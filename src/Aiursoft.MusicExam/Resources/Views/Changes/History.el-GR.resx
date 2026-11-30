@@ -30,6 +30,9 @@
   <data name="Details" xml:space="preserve">
     <value>Λεπτομέρειες</value>
   </data>
+  <data name="System" xml:space="preserve">
+    <value>Σύστημα</value>
+  </data>
   <data name="Time" xml:space="preserve">
     <value>Χρόνος</value>
   </data>

@@ -30,6 +30,9 @@
   <data name="Details" xml:space="preserve">
     <value>รายละเอียด</value>
   </data>
+  <data name="System" xml:space="preserve">
+    <value>ระบบ</value>
+  </data>
   <data name="Time" xml:space="preserve">
     <value>เวลา</value>
   </data>

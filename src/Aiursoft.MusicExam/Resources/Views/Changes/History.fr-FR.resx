@@ -30,6 +30,9 @@
   <data name="Details" xml:space="preserve">
     <value>Détails</value>
   </data>
+  <data name="System" xml:space="preserve">
+    <value>Système</value>
+  </data>
   <data name="Time" xml:space="preserve">
     <value>Heure</value>
   </data>

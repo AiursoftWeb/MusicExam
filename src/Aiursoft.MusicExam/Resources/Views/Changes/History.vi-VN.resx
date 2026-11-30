@@ -30,6 +30,9 @@
   <data name="Details" xml:space="preserve">
     <value>Chi tiết</value>
   </data>
+  <data name="System" xml:space="preserve">
+    <value>Hệ thống</value>
+  </data>
   <data name="Time" xml:space="preserve">
     <value>Thời gian</value>
   </data>
