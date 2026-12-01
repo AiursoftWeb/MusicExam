@@ -27,6 +27,12 @@
   <data name="Cancel" xml:space="preserve">
     <value>Cancelar</value>
   </data>
+  <data name="Configured" xml:space="preserve">
+    <value>Configurado</value>
+  </data>
+  <data name="Configured - enter a new value to replace" xml:space="preserve">
+    <value>Configurado - insira um novo valor para substituir</value>
+  </data>
   <data name="Confirm Reset" xml:space="preserve">
     <value>Confirmar Redefinição</value>
   </data>
@@ -39,11 +45,17 @@
   <data name="Enabled" xml:space="preserve">
     <value>Habilitado</value>
   </data>
+  <data name="Enter secret" xml:space="preserve">
+    <value>Digite o segredo</value>
+  </data>
   <data name="Global Settings" xml:space="preserve">
     <value>Configurações Globais</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
     <value>Gerenciar configurações globais do aplicativo. As substituições de configuração são somente leitura.</value>
+  </data>
+  <data name="Not configured" xml:space="preserve">
+    <value>Não configurado</value>
   </data>
   <data name="Reset" xml:space="preserve">
     <value>Redefinir</value>

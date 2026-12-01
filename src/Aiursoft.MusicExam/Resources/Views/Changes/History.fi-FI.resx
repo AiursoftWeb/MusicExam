@@ -30,6 +30,9 @@
   <data name="Details" xml:space="preserve">
     <value>Yksityiskohdat</value>
   </data>
+  <data name="System" xml:space="preserve">
+    <value>Järjestelmä</value>
+  </data>
   <data name="Time" xml:space="preserve">
     <value>Aika</value>
   </data>
