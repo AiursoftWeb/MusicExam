@@ -88,7 +88,7 @@ The application defaults are defined in [`src/Aiursoft.MusicExam/appsettings.jso
   "ConnectionStrings": {
     "AllowCache": "True",
     "DbType": "Sqlite",
-    "DefaultConnection": "DataSource=app.db;Cache=Shared"
+    "DefaultConnection": "DataSource=app.db"
     // sudo docker run -d --name db -e MYSQL_RANDOM_ROOT_PASSWORD=true -e MYSQL_DATABASE=template -e MYSQL_USER=template -e MYSQL_PASSWORD=template_password -p 3306:3306 hub.aiursoft.com/mysql
     //"DbType": "MySql",
     //"DefaultConnection": "Server=localhost;Database=template;Uid=template;Pwd=template_password;"
