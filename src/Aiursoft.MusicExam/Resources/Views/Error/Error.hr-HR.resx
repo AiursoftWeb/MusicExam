@@ -21,6 +21,9 @@
       <data name="Back to Home" xml:space="preserve">
     <value>Natrag na početnu</value>
   </data>
+  <data name="Error" xml:space="preserve">
+    <value>Pogreška</value>
+  </data>
   <data name="Please check the URL and try again. If you believe this is a server error, please contact support." xml:space="preserve">
     <value>Provjerite URL i pokušajte ponovno. Ako smatrate da je došlo do pogreške na poslužitelju, kontaktirajte podršku.</value>
   </data>
