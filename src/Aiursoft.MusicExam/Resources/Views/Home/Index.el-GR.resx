@@ -67,16 +67,16 @@
     <value>Αυτόματη Διαχείριση Ζώνης Ώρας</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages for global reach." xml:space="preserve">
-    <value>Αυτόματη, τεχνητή νοημοσύνη μετάφραση σε 28 γλώσσες για παγκόσμια εμβέλεια.</value>
+    <value>Αυτόματη μετάφραση με τεχνητή νοημοσύνη σε 28 γλώσσες για παγκόσμια εμβέλεια.</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
-    <value>Αυτόματη, AI-οδηγούμενη μετάφραση σε 28 γλώσσες.</value>
+    <value>Αυτόματη μετάφραση με τεχνητή νοημοσύνη σε 28 γλώσσες.</value>
   </data>
   <data name="Available Exams" xml:space="preserve">
-    <value>Διαθέσιμα Εξετάσεις</value>
+    <value>Διαθέσιμες Εξετάσεις</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
-    <value>Επεξεργασία Υπόβαθρο Εργασίας</value>
+    <value>Επεξεργασία Εργασιών Παρασκηνίου</value>
   </data>
   <data name="Build your next big thing," xml:space="preserve">
     <value>Δημιουργήστε το επόμενό σας μεγάλο πράγμα,</value>
@@ -85,7 +85,7 @@
     <value>Ενσωματωμένη Διαχείριση Χρηστών</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
-    <value>Διαθέτει υποστήριξη για Docker για απλούς και συνεκτικούς τρόπους μεταφοράς.</value>
+    <value>Διαθέτει υποστήριξη Docker για απλοποιημένες και συνεπείς αναπτύξεις.</value>
   </data>
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
     <value>Διαθέτει πλήρη υποστήριξη Docker για απλοποιημένες, συνεπείς και αξιόπιστες αναπτύξεις.</value>
@@ -97,7 +97,7 @@
     <value>Πλήρης Βάση Ερωτήσεων</value>
   </data>
   <data name="Comprehensive Question Bank, Realistic Mock Exams, Detailed Analytics." xml:space="preserve">
-    <value>Εκτενής Βάση Ερωτήσεων, Πραγματικές Προσομοιώσεις Εξετάσεων, Λεπτομερή Αναλύσεις</value>
+    <value>Εκτενής Βάση Ερωτήσεων, Ρεαλιστικές Προσομοιώσεις Εξετάσεων, Λεπτομερείς Αναλύσεις.</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
     <value>Έλεγχος Συνοχής</value>
@@ -121,7 +121,7 @@
     <value>Σε Docker για Ανάπτυξη</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Dockerized for Easy Deployment</value>
+    <value>Έτοιμο για εύκολη ανάπτυξη με Docker</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>Δυναμική Γραμμή Πλοήγησης</value>
@@ -133,7 +133,7 @@
     <value>Εύκολη εναλλαγή μεταξύ παρόχων όπως SQLite, MySQL, SQL Server και μιας βάσης δεδομένων στη μνήμη για δοκιμές.</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
-    <value>Εύκολα γράψτε δοκιμές ενοποίησης χρησιμοποιώντας βάσεις δεδομένων στη μνήμη, προσωρινά συστήματα αρχείων, ενσωματωμένη μοκινγκ και πραγματικές εξελίξεις HTTP αιτήσεων.</value>
+    <value>Γράψτε εύκολα δοκιμές ενοποίησης χρησιμοποιώντας βάσεις δεδομένων στη μνήμη, προσωρινά συστήματα αρχείων, ενσωματωμένο mocking και προσομοίωση πραγματικών αιτημάτων HTTP.</value>
   </data>
   <data name="FAQ" xml:space="preserve">
     <value>Συχνές Ερωτήσεις</value>
@@ -142,7 +142,7 @@
     <value>Λειτουργίες</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
-    <value>Διαθέτει ένα ενσωματωμένο σύστημα διαχείρισης αρχείων με αυτόματη συμπίεση αβαρίων και προστασία της ιδιωτικότητας.</value>
+    <value>Διαθέτει ενσωματωμένο σύστημα διαχείρισης αρχείων με αυτόματη συμπίεση avatar και προστασία της ιδιωτικότητας.</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>Διαθέτει ενσωματωμένο σύστημα διαχείρισης αρχείων με αυτόματη συμπίεση avatar.</value>
@@ -196,7 +196,7 @@
     <value>Markdown σε HTML</value>
   </data>
   <data name="Master Your Music Theory" xml:space="preserve">
-    <value>Εξασκήσου τη Θεωρία Μουσικής σου</value>
+    <value>Κατακτήστε τη Θεωρία της Μουσικής</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>Τα μοντέλα ελέγχονται στην πλευρά του πελάτη και του διακομιστή βάσει των σημειώσεων δεδομένων.</value>
@@ -220,7 +220,7 @@
     <value>Ενσωμάτωση OpenID Connect</value>
   </data>
   <data name="Practice anytime, anywhere. Our platform is fully responsive and works on all your devices." xml:space="preserve">
-    <value>Πρακτική οποιαδήποτε στιγμή, οπουδήποτε. Το πλατφόρμα μας είναι εντελώς ευέλικτο και λειτουργεί σε όλες τις συσκευές σας.</value>
+    <value>Εξασκηθείτε οποτεδήποτε, οπουδήποτε. Η πλατφόρμα μας είναι πλήρως προσαρμόσιμη και λειτουργεί σε όλες τις συσκευές σας.</value>
   </data>
   <data name="Practice with thousands of questions from official sources, covering all levels and topics." xml:space="preserve">
     <value>Άσκηση με χιλιάδες ερωτήσεις από επίσημες πηγές, που καλύπτουν όλα τα επίπεδα και τα θέματα.</value>
@@ -235,10 +235,10 @@
     <value>Διαβάστε το έγγραφο</value>
   </data>
   <data name="Realistic Mock Exams" xml:space="preserve">
-    <value>Πραγματικά Μοντέλα Εξετάσεων</value>
+    <value>Ρεαλιστικές Προσομοιώσεις Εξετάσεων</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
-    <value>Αποκρισιμό Σχεδιασμό</value>
+    <value>Προσαρμόσιμος Σχεδιασμός</value>
   </data>
   <data name="Reviews" xml:space="preserve">
     <value>Κριτικές</value>
@@ -256,13 +256,13 @@
     <value>Επιλέξτε το σχολείο και το επίπεδό σας για να ξεκινήσετε την εξάσκηση.</value>
   </data>
   <data name="Sharpen your sight-singing skills with a vast library of melodies and interactive exercises." xml:space="preserve">
-    <value>Βελτιώστε τις δεξιότητές σας στην υποκειμενική εκτέλεση με μία εκτεταμένη βιβλιοθήκη μελωδιών και αλληλεπιδραστικές ασκήσεις.</value>
+    <value>Βελτιώστε τις δεξιότητές σας στο σολφέζ (τραγούδι εκ πρώτης όψεως) με μια εκτενή βιβλιοθήκη μελωδιών και διαδραστικές ασκήσεις.</value>
   </data>
   <data name="Sight-Singing Practice" xml:space="preserve">
-    <value>Άσκηση Ακολουθίας Τραγουδιού</value>
+    <value>Εξάσκηση Σολφέζ (Εκ πρώτης όψεως τραγούδι)</value>
   </data>
   <data name="Simulate the real exam environment with timed mock tests and get a feel for the actual challenge." xml:space="preserve">
-    <value>Προσομοίωση του πραγματικού περιβάλλοντος εξετάσεων με χρονομετρημένα μοντέλα εξετάσεων και αισθητική της πραγματικής πρόκλησης.</value>
+    <value>Προσομοιώστε το πραγματικό περιβάλλον εξετάσεων με χρονομετρημένες δοκιμαστικές εξετάσεις και νιώστε την πραγματική πρόκληση.</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>Έξυπνες Υπερκαλύψεις Ρυθμίσεων</value>
@@ -274,13 +274,13 @@
     <value>Έξυπνη λειτουργία σκούρου θέματος που προσαρμόζεται αυτόματα στις ρυθμίσεις συστήματος του χρήστη.</value>
   </data>
   <data name="Start Practice" xml:space="preserve">
-    <value>Ξεκίνα Πράξη</value>
+    <value>Ξεκινήστε την Εξάσκηση</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>Ξεκινήστε ένα νέο έργο</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>Υποστηρίζει και τις δύο μεταβλητές περιβάλλοντος και ρυθμίσεις που βασίζονται σε βάση δεδομένων, με αυτόματη προτεραιότητα προς τις μεταβλητές περιβάλλοντος για ομαλή αντικατάσταση.</value>
+    <value>Υποστηρίζει τόσο μεταβλητές περιβάλλοντος όσο και ρυθμίσεις που αποθηκεύονται στη βάση δεδομένων, με αυτόματη προτεραιότητα στις μεταβλητές περιβάλλοντος για απρόσκοπτη αντικατάσταση.</value>
   </data>
   <data name="Technical Lead" xml:space="preserve">
     <value>Τεχνικός Υπεύθυνος</value>
@@ -298,7 +298,7 @@
     <value>Αυτό είναι ένα πρότυπο έργο, από όπου ξεκινάμε το ταξίδι...</value>
   </data>
   <data name="Track your performance, view detailed score reports, and identify your strengths and weaknesses." xml:space="preserve">
-    <value>Παρακολουθήστε την επίδοσή σας, ανακαλύψτε λεπτομερείς αναφορές βαθμολογίας και αναγνωρίστε τις δυνάμεις και τα αδύναμα σας.</value>
+    <value>Παρακολουθήστε την επίδοσή σας, δείτε λεπτομερείς αναφορές βαθμολογίας και εντοπίστε τα δυνατά και τα αδύνατα σημεία σας.</value>
   </data>
   <data name="Usage" xml:space="preserve">
     <value>Χρήση</value>

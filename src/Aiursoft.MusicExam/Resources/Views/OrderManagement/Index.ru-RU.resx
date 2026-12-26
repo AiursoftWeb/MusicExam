@@ -22,7 +22,7 @@
     <value>Перетащите элементы, чтобы изменить их порядок. Нажмите &quot;Сохранить&quot;, когда закончите.</value>
   </data>
   <data name="Failed to save order. Please try again." xml:space="preserve">
-    <value>Не удалось сохранить заказ. Пожалуйста, попробуйте снова.</value>
+    <value>Не удалось сохранить порядок. Пожалуйста, попробуйте снова.</value>
   </data>
   <data name="Level" xml:space="preserve">
     <value>Уровень</value>

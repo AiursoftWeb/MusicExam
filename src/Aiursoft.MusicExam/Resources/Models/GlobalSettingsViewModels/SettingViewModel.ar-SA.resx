@@ -31,7 +31,7 @@
     <value>الوصف</value>
   </data>
   <data name="Is Configured" xml:space="preserve">
-    <value>تم الإعداد</value>
+    <value>تم التهيئة</value>
   </data>
   <data name="Is Overridden By Config" xml:space="preserve">
     <value>هل تم تجاوز القيمة بواسطة الإعدادات؟</value>

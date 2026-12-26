@@ -43,7 +43,7 @@
     <value>Verwalten Sie, welche Rollen berechtigt sind, auf jedes Dokument zuzugreifen.</value>
   </data>
   <data name="Manage which roles are authorized to access each question bank." xml:space="preserve">
-    <value>Verwalten Sie, welche Rollen berechtigt sind, auf jedes Fragebank-Zeugnis zuzugreifen.</value>
+    <value>Verwalten Sie, welche Rollen berechtigt sind, auf jede Fragebank zuzugreifen.</value>
   </data>
   <data name="No roles authorized (Public)" xml:space="preserve">
     <value>Keine Rollen autorisiert (Öffentlich)</value>
@@ -52,7 +52,7 @@
     <value>Anzahl der Prüfungen</value>
   </data>
   <data name="Paper Title" xml:space="preserve">
-    <value>Papierüberschrift</value>
+    <value>Prüfungstitel</value>
   </data>
   <data name="Question Bank Name" xml:space="preserve">
     <value>Fragebankname</value>

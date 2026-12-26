@@ -31,7 +31,7 @@
     <value>الأدوار المُصرَّح لها</value>
   </data>
   <data name="Global Management" xml:space="preserve">
-    <value>الإدارة العالمية</value>
+    <value>الإدارة العامة</value>
   </data>
   <data name="Global Question Bank Management" xml:space="preserve">
     <value>إدارة مكتبة الأسئلة العالمية</value>
@@ -61,7 +61,7 @@
     <value>المدرسة / المستوى</value>
   </data>
   <data name="paper(s)" xml:space="preserve">
-    <value>ورقة(ورق)</value>
+    <value>ورقة / أوراق</value>
   </data>
 
 </root>

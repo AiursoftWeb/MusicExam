@@ -52,7 +52,7 @@
     <value>Joburi în fundal</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
-    <value>Cerere invalidă</value>
+    <value>Cerere greșită</value>
   </data>
   <data name="Change Avatar" xml:space="preserve">
     <value>Schimbă Avatarul</value>

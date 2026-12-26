@@ -31,7 +31,7 @@
     <value>Επιτρέπει τη πλήρη διαχείριση ερωτήσεων και εξεταστικών δοκιμίων.</value>
   </data>
   <data name="Allows managing the roles authorized to access each question bank." xml:space="preserve">
-    <value>Επιτρέπει τη διαχείριση των ρόλων που έχουν εξουσία πρόσβασης σε κάθε βάση ερωτήσεων.</value>
+    <value>Επιτρέπει τη διαχείριση των ρόλων που έχουν εξουσιοδότηση πρόσβασης σε κάθε βάση ερωτήσεων.</value>
   </data>
   <data name="Allows modification of role names and their assigned permissions." xml:space="preserve">
     <value>Επιτρέπει την τροποποίηση των ονομάτων ρόλων και των αντιστοιχισμένων δικαιωμάτων πρόσβασης.</value>
@@ -115,7 +115,7 @@
     <value>Τροποποίηση Ερωτήσεων</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
-    <value>Διαβάστε Δικαιώματα</value>
+    <value>Ανάγνωση Δικαιωμάτων</value>
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Ανάγνωση Ρόλων</value>
@@ -127,7 +127,7 @@
     <value>Επανεκκίνηση αυτής της εφαρμογής</value>
   </data>
   <data name="Take Exam" xml:space="preserve">
-    <value>Δώστε Εξέταση</value>
+    <value>Συμμετοχή σε Εξετάσεις</value>
   </data>
   <data name="View Accounting" xml:space="preserve">
     <value>Προβολή Λογιστικών</value>
@@ -142,7 +142,7 @@
     <value>Προβολή Ιστορικού Αλλαγών</value>
   </data>
   <data name="View System Context" xml:space="preserve">
-    <value>Προβολή Συστημικού Περιεχομένου</value>
+    <value>Προβολή Πλαισίου Συστήματος</value>
   </data>
 
 </root>

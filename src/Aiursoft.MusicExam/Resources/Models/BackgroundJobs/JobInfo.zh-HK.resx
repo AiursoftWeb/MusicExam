@@ -19,13 +19,13 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Completed at" xml:space="preserve">
-    <value>完成於</value>
+    <value>完成時間</value>
   </data>
   <data name="Error message" xml:space="preserve">
     <value>錯誤訊息</value>
   </data>
   <data name="Job ID" xml:space="preserve">
-    <value>工作編號</value>
+    <value>工作 ID</value>
   </data>
   <data name="Job Name" xml:space="preserve">
     <value>工作名稱</value>
@@ -34,7 +34,7 @@
     <value>隊列名稱</value>
   </data>
   <data name="Queued at" xml:space="preserve">
-    <value>已排入佇列時間</value>
+    <value>加入佇列時間</value>
   </data>
   <data name="Service type" xml:space="preserve">
     <value>服務類型</value>

@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Access Denied" xml:space="preserve">
-    <value>Πρόσβαση αρνημένη</value>
+    <value>Πρόσβαση απαγορευμένη</value>
   </data>
   <data name="Accounting" xml:space="preserve">
     <value>Λογιστική</value>
@@ -49,10 +49,10 @@
     <value>Ανώνυμος</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
-    <value>Ημικυκλικές Εργασίες</value>
+    <value>Εργασίες Παρασκηνίου</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
-    <value>Λάθος αίτημα</value>
+    <value>Λάθος Αίτημα</value>
   </data>
   <data name="Change Avatar" xml:space="preserve">
     <value>Αλλαγή Avatar</value>
@@ -130,7 +130,7 @@
     <value>Πληροφορίες</value>
   </data>
   <data name="Internal Server Error" xml:space="preserve">
-    <value>Internal Server Error</value>
+    <value>Εσωτερικό Σφάλμα Διακομιστή</value>
   </data>
   <data name="Lockout" xml:space="preserve">
     <value>Μπλοκάρισμα</value>
@@ -145,10 +145,10 @@
     <value>Διαχείριση</value>
   </data>
   <data name="Manage Display Order" xml:space="preserve">
-    <value>Διαχείριση Τάξης Εμφάνισης</value>
+    <value>Διαχείριση Σειράς Εμφάνισης</value>
   </data>
   <data name="Manage Level Authorization" xml:space="preserve">
-    <value>Διαχείριση Επιπέδου Εξουσιοδότησης</value>
+    <value>Διαχείριση Εξουσιοδότησης Επιπέδου</value>
   </data>
   <data name="Manage Paper Roles" xml:space="preserve">
     <value>Διαχείριση Ρόλων Εξετάσεων</value>
@@ -160,10 +160,10 @@
     <value>Διαχείριση Ερωτήσεων</value>
   </data>
   <data name="Monthly finance report" xml:space="preserve">
-    <value>Μηνιαίο αναφορά χρηματοοικονομικών</value>
+    <value>Μηνιαία οικονομική αναφορά</value>
   </data>
   <data name="Music Exam Dashboard" xml:space="preserve">
-    <value>Μουσικό Πίνακας Εξετάσεων</value>
+    <value>Πίνακας Ελέγχου Μουσικών Εξετάσεων</value>
   </data>
   <data name="My Exam History" xml:space="preserve">
     <value>Το Ιστορικό των Εξετάσεών μου</value>

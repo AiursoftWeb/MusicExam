@@ -25,7 +25,7 @@
     <value>Додати нових користувачів</value>
   </data>
   <data name="Allows assigning or removing roles for any user." xml:space="preserve">
-    <value>Дозволяє призначати або знімати ролі для будь-кого користувача.</value>
+    <value>Дозволяє призначати або знімати ролі для будь-якого користувача.</value>
   </data>
   <data name="Allows full management of questions and exam papers." xml:space="preserve">
     <value>Дозволяє повне керування питаннями та іспитовими роботами.</value>

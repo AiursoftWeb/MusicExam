@@ -19,13 +19,13 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Completed at" xml:space="preserve">
-    <value>Concluído em</value>
+    <value>Concluído às</value>
   </data>
   <data name="Error message" xml:space="preserve">
     <value>Mensagem de erro</value>
   </data>
   <data name="Job ID" xml:space="preserve">
-    <value>ID do Trabalho</value>
+    <value>ID da Tarefa</value>
   </data>
   <data name="Job Name" xml:space="preserve">
     <value>Nome do Trabalho</value>
@@ -34,13 +34,13 @@
     <value>Nome da Fila</value>
   </data>
   <data name="Queued at" xml:space="preserve">
-    <value>Em fila em</value>
+    <value>Enfileirado em</value>
   </data>
   <data name="Service type" xml:space="preserve">
     <value>Tipo de serviço</value>
   </data>
   <data name="Started at" xml:space="preserve">
-    <value>Iniciado em</value>
+    <value>Iniciado às</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Estado</value>

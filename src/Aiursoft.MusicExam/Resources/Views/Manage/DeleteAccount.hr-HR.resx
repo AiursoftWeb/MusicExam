@@ -31,7 +31,7 @@
     <value>Brisanje računa</value>
   </data>
   <data name="Delete Account Data" xml:space="preserve">
-    <value>Izbriši podatke računa</value>
+    <value>Obriši podatke računa</value>
   </data>
   <data name="This action will permanently erase your profile and all your exam records from our servers. This action cannot be undone." xml:space="preserve">
     <value>Ova radnja trajno će obrisati vaš profil i sve vaše ispitne zapise s naših poslužitelja. Ovaj postupak se ne može poništiti.</value>

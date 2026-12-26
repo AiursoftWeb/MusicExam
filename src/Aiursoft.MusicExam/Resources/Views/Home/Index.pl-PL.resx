@@ -64,13 +64,13 @@
     <value>Automatyczne Wstrzykiwanie Zależności</value>
   </data>
   <data name="Automatic Time Zone Handling" xml:space="preserve">
-    <value>Automatyczne obsługa stref czasowych</value>
+    <value>Automatyczna obsługa stref czasowych</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages for global reach." xml:space="preserve">
     <value>Automatyczne, napędzane przez AI tłumaczenie na 28 języków dla globalnego zasięgu.</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
-    <value>Automatyczny, oparty na AI tłumaczenie na 28 języków.</value>
+    <value>Automatyczne, oparte na AI tłumaczenie na 28 języków.</value>
   </data>
   <data name="Available Exams" xml:space="preserve">
     <value>Dostępne Egzaminy</value>
@@ -112,16 +112,16 @@
     <value>Szczegółowa analiza</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>Twórz wyłączni w UTC, podczas gdy system automatycznie konwertuje i wyświetla daty w strefie czasowej użytkownika.</value>
+    <value>Twórz wyłącznie w UTC, podczas gdy system automatycznie konwertuje i wyświetla daty w lokalnej strefie czasowej użytkownika.</value>
   </data>
   <data name="Discussions page" xml:space="preserve">
     <value>Strona dyskusji</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
-    <value>Dockerowany do wdrożenia</value>
+    <value>Skonteneryzowany do wdrożenia</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Dockerizowany dla łatwego wdrożenia</value>
+    <value>Skonteneryzowany dla łatwego wdrożenia</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>Dynamiczny Pasek Nawigacyjny</value>

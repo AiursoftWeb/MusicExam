@@ -22,7 +22,7 @@
     <value>Ziehen Sie Elemente per Drag and Drop, um sie neu zu ordnen. Klicken Sie auf Speichern, wenn Sie fertig sind.</value>
   </data>
   <data name="Failed to save order. Please try again." xml:space="preserve">
-    <value>Fehler beim Speichern der Bestellung. Bitte versuchen Sie es erneut.</value>
+    <value>Fehler beim Speichern der Reihenfolge. Bitte versuchen Sie es erneut.</value>
   </data>
   <data name="Level" xml:space="preserve">
     <value>Stufe</value>
@@ -31,13 +31,13 @@
     <value>Anzeigereihenfolge verwalten</value>
   </data>
   <data name="Order saved successfully!" xml:space="preserve">
-    <value>Bestellung erfolgreich gespeichert!</value>
+    <value>Reihenfolge erfolgreich gespeichert!</value>
   </data>
   <data name="Papers" xml:space="preserve">
-    <value>Aufgaben</value>
+    <value>Prüfungsbögen</value>
   </data>
   <data name="Save Order" xml:space="preserve">
-    <value>Bestellen speichern</value>
+    <value>Reihenfolge speichern</value>
   </data>
 
 </root>

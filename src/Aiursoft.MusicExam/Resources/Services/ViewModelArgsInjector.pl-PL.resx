@@ -52,7 +52,7 @@
     <value>Zadania w tle</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
-    <value>Błąd żądania</value>
+    <value>Błędne żądanie</value>
   </data>
   <data name="Change Avatar" xml:space="preserve">
     <value>Zmień awatar</value>

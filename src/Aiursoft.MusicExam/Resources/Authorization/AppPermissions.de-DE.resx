@@ -28,7 +28,7 @@
     <value>Ermöglicht das Zuweisen oder Entfernen von Rollen für beliebige Benutzer.</value>
   </data>
   <data name="Allows full management of questions and exam papers." xml:space="preserve">
-    <value>Ermöglicht die vollständige Verwaltung von Fragen und Prüfungspapieren.</value>
+    <value>Ermöglicht die vollständige Verwaltung von Fragen und Prüfungsbögen.</value>
   </data>
   <data name="Allows managing the roles authorized to access each question bank." xml:space="preserve">
     <value>Ermöglicht die Verwaltung der Rollen, die berechtigt sind, auf jede Fragebank zuzugreifen.</value>

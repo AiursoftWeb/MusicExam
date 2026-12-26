@@ -49,7 +49,7 @@
     <value>Aiursoft Template est notre choix définitif pour les projets d&apos;entreprise ! Il est conçu pour les développeurs, léger mais puissant. Nous pouvons ignorer tout le code passe-partout pour l&apos;authentification et la gestion des utilisateurs.</value>
   </data>
   <data name="All content is based on the official curriculum of major music conservatories." xml:space="preserve">
-    <value>Tout le contenu est basé sur le programme officiel des grandes écoles de musique.</value>
+    <value>Tout le contenu est basé sur le programme officiel des grands conservatoires de musique.</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Toutes les dépendances sont automatiquement enregistrées et toujours disponibles via l&apos;injection de constructeur.</value>
@@ -109,7 +109,7 @@
     <value>Site Web du Tableau de Bord</value>
   </data>
   <data name="Detailed Analytics" xml:space="preserve">
-    <value>Analytiques détaillées</value>
+    <value>Analyses détaillées</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
     <value>Développez exclusivement en UTC tandis que le système convertit automatiquement et affiche les dates dans le fuseau horaire local de l&apos;utilisateur.</value>
@@ -145,7 +145,7 @@
     <value>Propose un système de gestion de fichiers intégré avec compression automatique des avatars et protection de la vie privée.</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
-    <value>Intègre un système de gestion de fichiers intégré avec compression automatique des avatars.</value>
+    <value>Propose un système de gestion de fichiers intégré avec compression automatique des avatars.</value>
   </data>
   <data name="Free" xml:space="preserve">
     <value>Gratuit</value>
@@ -226,7 +226,7 @@
     <value>Pratiquez avec des milliers de questions provenant de sources officielles, couvrant tous les niveaux et tous les sujets.</value>
   </data>
   <data name="Progress" xml:space="preserve">
-    <value>Progress</value>
+    <value>Progression</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>Autorisation RBAC</value>
@@ -265,7 +265,7 @@
     <value>Simulez l&apos;environnement réel d&apos;examen avec des tests blancs chronométrés et ressentez la véritable difficulté.</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
-    <value>Overrides de configuration intelligents</value>
+    <value>Substitutions intelligentes de configuration</value>
   </data>
   <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Mode sombre intelligent qui s&apos;adapte aux paramètres système de l&apos;utilisateur.</value>
@@ -295,7 +295,7 @@
     <value>Il s&apos;agit d&apos;un projet modèle</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
-    <value>Il s&apos;agit d&apos;un projet modèle, d&apos;où nous lançons le voyageur...</value>
+    <value>Il s'agit d'un projet modèle, où nous commençons le voyage...</value>
   </data>
   <data name="Track your performance, view detailed score reports, and identify your strengths and weaknesses." xml:space="preserve">
     <value>Suivez vos performances, consultez des rapports détaillés sur vos résultats et identifiez vos points forts et vos points faibles.</value>

@@ -55,13 +55,13 @@
     <value>시험지 제목</value>
   </data>
   <data name="Question Bank Name" xml:space="preserve">
-    <value>질문 은행 이름</value>
+    <value>문제은행 이름</value>
   </data>
   <data name="School / Level" xml:space="preserve">
-    <value>학교 / 학년</value>
+    <value>학교 / 등급</value>
   </data>
   <data name="paper(s)" xml:space="preserve">
-    <value>문제지(들)</value>
+    <value>개</value>
   </data>
 
 </root>

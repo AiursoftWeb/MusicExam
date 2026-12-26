@@ -52,7 +52,7 @@
     <value>Anonyme</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
-    <value>Travaux en arrière-plan</value>
+    <value>Tâches en arrière-plan</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
     <value>Requête incorrecte</value>
@@ -73,7 +73,7 @@
     <value>Cliquez pour vous connecter</value>
   </data>
   <data name="Create Exam Paper" xml:space="preserve">
-    <value>Créer une feuille d&apos;examen</value>
+    <value>Créer un sujet d'examen</value>
   </data>
   <data name="Create Role" xml:space="preserve">
     <value>Créer un rôle</value>
@@ -154,7 +154,7 @@
     <value>Gérer l&apos;autorisation de niveau</value>
   </data>
   <data name="Manage Paper Roles" xml:space="preserve">
-    <value>Gérer les rôles de papier</value>
+    <value>Gérer les rôles des sujets d'examen</value>
   </data>
   <data name="Manage Question Bank Roles" xml:space="preserve">
     <value>Gérer les rôles de la banque de questions</value>
@@ -202,7 +202,7 @@
     <value>Résultat -</value>
   </data>
   <data name="Review - " xml:space="preserve">
-    <value>Revue -</value>
+    <value>Révision - </value>
   </data>
   <data name="Role Details" xml:space="preserve">
     <value>Détails du rôle</value>

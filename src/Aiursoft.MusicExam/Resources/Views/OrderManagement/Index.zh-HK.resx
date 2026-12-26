@@ -22,7 +22,7 @@
     <value>拖曳並放下項目以重新排序。完成後按「儲存」。</value>
   </data>
   <data name="Failed to save order. Please try again." xml:space="preserve">
-    <value>儲存訂單失敗。請再試一次。</value>
+    <value>儲存順序失敗，請再試一次。</value>
   </data>
   <data name="Level" xml:space="preserve">
     <value>級別</value>

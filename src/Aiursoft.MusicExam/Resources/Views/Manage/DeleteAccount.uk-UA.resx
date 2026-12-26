@@ -25,13 +25,13 @@
     <value>Скасувати</value>
   </data>
   <data name="Danger Zone" xml:space="preserve">
-    <value>Зона небезпеки</value>
+    <value>Небезпечна зона</value>
   </data>
   <data name="Delete Account" xml:space="preserve">
     <value>Видалити акаунт</value>
   </data>
   <data name="Delete Account Data" xml:space="preserve">
-    <value>Видалити дані акаунта</value>
+    <value>Видалити дані облікового запису</value>
   </data>
   <data name="This action will permanently erase your profile and all your exam records from our servers. This action cannot be undone." xml:space="preserve">
     <value>Ця дія назавжди видалить ваш профіль та всі записи про іспити з наших серверів. Цю дію неможливо скасувати.</value>

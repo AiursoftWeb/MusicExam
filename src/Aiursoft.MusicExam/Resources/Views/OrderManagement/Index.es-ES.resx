@@ -22,7 +22,7 @@
     <value>Arrastre y suelte los elementos para reordenarlos. Haga clic en Guardar cuando termine.</value>
   </data>
   <data name="Failed to save order. Please try again." xml:space="preserve">
-    <value>No se ha podido guardar el pedido. Por favor, inténtelo de nuevo.</value>
+    <value>No se ha podido guardar el orden. Por favor, inténtelo de nuevo.</value>
   </data>
   <data name="Level" xml:space="preserve">
     <value>Nivel</value>
@@ -31,7 +31,7 @@
     <value>Administrar el orden de visualización</value>
   </data>
   <data name="Order saved successfully!" xml:space="preserve">
-    <value>Orden guardada correctamente!</value>
+    <value>¡Orden guardado correctamente!</value>
   </data>
   <data name="Papers" xml:space="preserve">
     <value>Exámenes</value>

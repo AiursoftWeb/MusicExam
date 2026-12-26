@@ -64,7 +64,7 @@
     <value>自動依賴注入</value>
   </data>
   <data name="Automatic Time Zone Handling" xml:space="preserve">
-    <value>自動時間區處理</value>
+    <value>自動時區處理</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages for global reach." xml:space="preserve">
     <value>自動化、AI 驅動的翻譯，支援 28 種語言，助您觸及全球市場。</value>
@@ -112,7 +112,7 @@
     <value>詳細分析</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>專注於 UTC 進行開發，而系統會自動將日期轉換並顯示為使用者的本地時間區。</value>
+    <value>全程以 UTC 進行開發，而系統會自動將日期轉換並顯示為使用者的本地時區。</value>
   </data>
   <data name="Discussions page" xml:space="preserve">
     <value>討論頁面</value>
@@ -259,7 +259,7 @@
     <value>透過龐大的旋律資料庫與互動練習，提升你的視唱能力。</value>
   </data>
   <data name="Sight-Singing Practice" xml:space="preserve">
-    <value>視譜練唱練習</value>
+    <value>視唱練習</value>
   </data>
   <data name="Simulate the real exam environment with timed mock tests and get a feel for the actual challenge." xml:space="preserve">
     <value>模擬真實考試環境，透過計時模擬考感受實際挑戰。</value>

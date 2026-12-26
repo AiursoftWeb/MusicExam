@@ -31,7 +31,7 @@
     <value>Skapa nytt provpapper</value>
   </data>
   <data name="Delete" xml:space="preserve">
-    <value>Radera</value>
+    <value>Ta bort</value>
   </data>
   <data name="Edit" xml:space="preserve">
     <value>Redigera</value>

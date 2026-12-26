@@ -31,10 +31,10 @@
     <value>Nama Pekerjaan</value>
   </data>
   <data name="Queue Name" xml:space="preserve">
-    <value>Nama Antrean</value>
+    <value>Nama Antrian</value>
   </data>
   <data name="Queued at" xml:space="preserve">
-    <value>Antrian pada</value>
+    <value>Di-antre pada</value>
   </data>
   <data name="Service type" xml:space="preserve">
     <value>Jenis layanan</value>

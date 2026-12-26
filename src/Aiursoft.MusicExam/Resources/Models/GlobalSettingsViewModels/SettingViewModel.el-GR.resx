@@ -31,7 +31,7 @@
     <value>Περιγραφή</value>
   </data>
   <data name="Is Configured" xml:space="preserve">
-    <value>Ρυθμισμένο</value>
+    <value>Είναι Ρυθμισμένο</value>
   </data>
   <data name="Is Overridden By Config" xml:space="preserve">
     <value>Εκτελείται από Ρυθμίσεις</value>
@@ -49,7 +49,7 @@
     <value>Υποφάκελος</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
-    <value>Το {0} είναι απαραίτητο.</value>
+    <value>Το {0} είναι υποχρεωτικό.</value>
   </data>
   <data name="Type" xml:space="preserve">
     <value>Τύπος</value>

@@ -19,16 +19,16 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name=" The link to the brand&apos;s home page." xml:space="preserve">
-    <value>Der Link zur Homepage der Marke.</value>
+    <value>Der Link zur Startseite der Marke.</value>
   </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Benutzer können Nickname anpassen erlauben</value>
+    <value>Benutzer-Nickname bearbeiten erlauben</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Benutzern erlauben, ihren Spitznamen auf der Seite zur Profilverwaltung anzupassen.</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
-    <value>Brand-Startseite-URL</value>
+    <value>Marken-Startseiten-URL</value>
   </data>
   <data name="Brand Logo" xml:space="preserve">
     <value>Marken-Logo</value>
@@ -40,13 +40,13 @@
     <value>ICP-Nummer</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
-    <value>Projekt-Logo</value>
+    <value>Projektlogo</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>Projektname</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
-    <value>Die ICP-Lizenznummer für Nutzer aus dem chinesischen Festland. Leer lassen, um sie auszublenden.</value>
+    <value>Die ICP-Lizenznummer für Nutzer in der Volksrepublik China. Leer lassen, um sie auszublenden.</value>
   </data>
   <data name="The brand logo displayed in the navbar and sidebar. Will fallback to default logo if not set." xml:space="preserve">
     <value>Das Markenlogo, das in der Navigationsleiste und im Seitenbereich angezeigt wird. Fällt auf das Standard-Logo zurück, wenn nicht festgelegt.</value>

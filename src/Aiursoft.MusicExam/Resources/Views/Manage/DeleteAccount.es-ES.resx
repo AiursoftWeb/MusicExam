@@ -37,7 +37,7 @@
     <value>Esta acción eliminará permanentemente su perfil y todos sus registros de exámenes de nuestros servidores. Esta acción no se puede deshacer.</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
-    <value>Sí, elimina mi cuenta</value>
+    <value>Sí, eliminar mi cuenta</value>
   </data>
 
 </root>

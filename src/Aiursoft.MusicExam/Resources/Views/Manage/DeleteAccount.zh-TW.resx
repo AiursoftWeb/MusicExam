@@ -31,7 +31,7 @@
     <value>刪除帳戶</value>
   </data>
   <data name="Delete Account Data" xml:space="preserve">
-    <value>刪除帳戶資料</value>
+    <value>刪除帳號資料</value>
   </data>
   <data name="This action will permanently erase your profile and all your exam records from our servers. This action cannot be undone." xml:space="preserve">
     <value>此操作將永久刪除您的個人資料及所有考試紀錄，且無法復原。</value>

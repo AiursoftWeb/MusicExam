@@ -22,7 +22,7 @@
     <value>拖拽项目以重新排序。完成时点击保存。</value>
   </data>
   <data name="Failed to save order. Please try again." xml:space="preserve">
-    <value>保存订单失败，请重试。</value>
+    <value>保存顺序失败，请重试。</value>
   </data>
   <data name="Level" xml:space="preserve">
     <value>级别</value>
@@ -31,7 +31,7 @@
     <value>管理显示顺序</value>
   </data>
   <data name="Order saved successfully!" xml:space="preserve">
-    <value>订单保存成功！</value>
+    <value>顺序保存成功！</value>
   </data>
   <data name="Papers" xml:space="preserve">
     <value>试卷</value>

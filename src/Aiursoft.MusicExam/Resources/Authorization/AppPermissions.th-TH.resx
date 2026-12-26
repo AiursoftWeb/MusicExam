@@ -31,7 +31,7 @@
     <value>อนุญาตให้จัดการคำถามและข้อสอบได้อย่างสมบูรณ์</value>
   </data>
   <data name="Allows managing the roles authorized to access each question bank." xml:space="preserve">
-    <value>อนุญาตให้จัดการบทบาทที่ได้รับสิทธิ์ในการเข้าถึงแต่ละธนาคารคำถาม</value>
+    <value>อนุญาตให้จัดการบทบาทที่ได้รับสิทธิ์ในการเข้าถึงแต่ละคลังข้อสอบ</value>
   </data>
   <data name="Allows modification of role names and their assigned permissions." xml:space="preserve">
     <value>อนุญาตให้แก้ไขชื่อบทบาทและสิทธิ์ที่กำหนดให้</value>
@@ -52,7 +52,7 @@
     <value>อนุญาตให้ผู้ใช้เข้าร่วมการสอบ</value>
   </data>
   <data name="Allows viewing and modifying global application settings." xml:space="preserve">
-    <value>อนุญาตให้ดูและแก้ไขการตั้งค่าแอปพลิเคชันระดับโลก</value>
+    <value>อนุญาตให้ดูและแก้ไขการตั้งค่าส่วนกลางของแอปพลิเคชัน</value>
   </data>
   <data name="Allows viewing monthly active user statistics and details." xml:space="preserve">
     <value>อนุญาตให้ดูสถิติผู้ใช้ที่ใช้งานรายเดือนและรายละเอียด</value>
@@ -103,7 +103,7 @@
     <value>ให้สิทธิ์ในการรีสตาร์ทอินสแตนซ์แอปพลิเคชัน อาจทำให้เกิดการขัดจังหวะในการให้บริการ แต่การตั้งค่าและแคชทั้งหมดจะถูกโหลดใหม่</value>
   </data>
   <data name="Manage Global Settings" xml:space="preserve">
-    <value>จัดการการตั้งค่าทั่วโลก</value>
+    <value>จัดการการตั้งค่าส่วนกลาง</value>
   </data>
   <data name="Manage Question Bank Roles" xml:space="preserve">
     <value>จัดการบทบาทของคลังคำถาม</value>

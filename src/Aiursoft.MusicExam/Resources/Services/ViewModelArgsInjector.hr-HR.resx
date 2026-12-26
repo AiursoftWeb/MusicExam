@@ -70,13 +70,13 @@
     <value>Kreiraj korisnika</value>
   </data>
   <data name="Delete Account" xml:space="preserve">
-    <value>Brisanje računa</value>
+    <value>Obriši račun</value>
   </data>
   <data name="Delete Role" xml:space="preserve">
-    <value>Izbriši ulogu</value>
+    <value>Obriši ulogu</value>
   </data>
   <data name="Delete User" xml:space="preserve">
-    <value>Brisanje korisnika</value>
+    <value>Briši korisnika</value>
   </data>
   <data name="Directory" xml:space="preserve">
     <value>Direktorij</value>
@@ -100,7 +100,7 @@
     <value>Povijest ispita</value>
   </data>
   <data name="Features" xml:space="preserve">
-    <value>Značajke</value>
+    <value>Funkcionalnosti</value>
   </data>
   <data name="Global Management" xml:space="preserve">
     <value>Globalno upravljanje</value>
@@ -109,7 +109,7 @@
     <value>Upravljanje globalnom bankom pitanja</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
-    <value>Globalna postavka</value>
+    <value>Globalne postavke</value>
   </data>
   <data name="Home" xml:space="preserve">
     <value>Početna</value>
@@ -121,7 +121,7 @@
     <value>Info</value>
   </data>
   <data name="Internal Server Error" xml:space="preserve">
-    <value>Interna greška poslužitelja</value>
+    <value>Interna pogreška poslužitelja</value>
   </data>
   <data name="Lockout" xml:space="preserve">
     <value>Blokada</value>

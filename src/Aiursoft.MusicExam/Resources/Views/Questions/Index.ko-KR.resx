@@ -22,7 +22,7 @@
     <value>문제 추가</value>
   </data>
   <data name="Are you sure to delete this question?" xml:space="preserve">
-    <value>이 질문을 삭제하시겠습니까?</value>
+    <value>이 문제를 삭제하시겠습니까?</value>
   </data>
   <data name="Audio" xml:space="preserve">
     <value>오디오</value>
@@ -49,13 +49,13 @@
     <value>이 학교에서는 시험지를 찾지 못했습니다.</value>
   </data>
   <data name="No questions yet." xml:space="preserve">
-    <value>아직 질문이 없습니다.</value>
+    <value>아직 문제가 없습니다.</value>
   </data>
   <data name="Papers" xml:space="preserve">
     <value>문제지</value>
   </data>
   <data name="Questions" xml:space="preserve">
-    <value>질문들</value>
+    <value>문제</value>
   </data>
   <data name="Video" xml:space="preserve">
     <value>동영상</value>

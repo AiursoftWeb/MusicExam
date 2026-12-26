@@ -19,22 +19,22 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name=".NET Version" xml:space="preserve">
-    <value>.NET-version</value>
+    <value>.NET-versio</value>
   </data>
   <data name="An overview of the application&apos;s server environment, process, and current request context." xml:space="preserve">
     <value>Yleiskatsaus sovelluksen palvelinympäristöstä, prosessista ja nykyisestä pyyntökontekstista.</value>
   </data>
   <data name="Applied / Defined" xml:space="preserve">
-    <value>Sovellettu / Määritelty</value>
+    <value>Käytetty / Määritelty</value>
   </data>
   <data name="Are you sure you want to restart the application? This action is irreversible and will terminate all active connections." xml:space="preserve">
     <value>Oletko varma, että haluat käynnistää sovelluksen uudelleen? Tämä toiminto on peruuttamaton ja katkaisee kaikki aktiiviset yhteydet.</value>
   </data>
   <data name="CPU Architecture" xml:space="preserve">
-    <value>Keskussuorittimen arkkitehtuuri</value>
+    <value>Prosessorin arkkitehtuuri</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
-    <value>Suorittimen ytimet</value>
+    <value>Prosessoriytimet</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Peruuta</value>
@@ -70,7 +70,7 @@
     <value>GC-tila</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>Käsittelyjen määrä</value>
+    <value>Kahvojen määrä</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>Otsikko</value>
@@ -100,10 +100,10 @@
     <value>Polku</value>
   </data>
   <data name="Pending: {0}" xml:space="preserve">
-    <value>Määrittämättömät: {0}</value>
+    <value>Odottaa: {0}</value>
   </data>
   <data name="Process Architecture" xml:space="preserve">
-    <value>Prosessiarkkitehtuuri</value>
+    <value>Prosessin arkkitehtuuri</value>
   </data>
   <data name="Property" xml:space="preserve">
     <value>Ominaisuus</value>
@@ -163,10 +163,10 @@
     <value>Tämä sulkee sovelluksen hallitusti. Prosessinhallintajärjestelmän odotetaan käynnistävän sen uudelleen.</value>
   </data>
   <data name="Thread Count" xml:space="preserve">
-    <value>Läikeiden määrä</value>
+    <value>Säikeiden määrä</value>
   </data>
   <data name="Uptime" xml:space="preserve">
-    <value>Käyttöönotto-aika</value>
+    <value>Käytössäoloaika</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>Käyttäjänimi</value>

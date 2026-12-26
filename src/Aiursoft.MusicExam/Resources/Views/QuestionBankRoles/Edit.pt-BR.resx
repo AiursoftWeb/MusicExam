@@ -22,13 +22,13 @@
     <value>Controle de Acesso para</value>
   </data>
   <data name="Back to List" xml:space="preserve">
-    <value>Voltar para a lista</value>
+    <value>Voltar à Lista</value>
   </data>
   <data name="If no roles are selected, all papers in this level will be public to all users with exam permissions. Note: This authorization applies to ALL papers under" xml:space="preserve">
     <value>Se nenhuma função for selecionada, todos os questionários neste nível serão públicos para todos os usuários com permissões de exame. Observação: Essa autorização se aplica a TODOS os questionários sob</value>
   </data>
   <data name="If no roles are selected, this paper will be public to all users with exam permissions." xml:space="preserve">
-    <value>Se nenhuma função for selecionada, este documento será público para todos os usuários com permissões de exame.</value>
+    <value>Se nenhuma função for selecionada, esta prova será pública para todos os usuários com permissões de exame.</value>
   </data>
   <data name="If no roles are selected, this question bank will be public to all users with exam permissions." xml:space="preserve">
     <value>Se nenhuma função for selecionada, este banco de questões será público para todos os usuários com permissões de exame.</value>
@@ -37,7 +37,7 @@
     <value>Gerenciar Autorização por Nível</value>
   </data>
   <data name="Manage Paper Roles" xml:space="preserve">
-    <value>Gerenciar Papéis do Questionário</value>
+    <value>Gerenciar Funções da Prova</value>
   </data>
   <data name="Manage Question Bank Roles" xml:space="preserve">
     <value>Gerenciar Papéis do Banco de Questões</value>

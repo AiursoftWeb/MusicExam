@@ -25,10 +25,10 @@
     <value>Pogreška</value>
   </data>
   <data name="Please check the URL and try again. If you believe this is a server error, please contact support." xml:space="preserve">
-    <value>Provjerite URL i pokušajte ponovno. Ako smatrate da je došlo do pogreške na poslužitelju, kontaktirajte podršku.</value>
+    <value>Provjerite URL i pokušajte ponovno. Ako smatrate da se radi o grešci na poslužitelju, kontaktirajte podršku.</value>
   </data>
   <data name="Please check your request and try again. If you believe this is a server error, please contact support." xml:space="preserve">
-    <value>Provjerite svoju zahtjev i pokušajte ponovno. Ako smatrate da je došlo do pogreške poslužitelja, kontaktirajte podršku.</value>
+    <value>Provjerite svoj zahtjev i pokušajte ponovno. Ako smatrate da je ovo pogreška poslužitelja, kontaktirajte podršku.</value>
   </data>
   <data name="Please contact the administrator to pay and activate your account. Or try signing out and signing in again." xml:space="preserve">
     <value>Molimo kontaktirajte administratora kako biste platili i aktivirali svoj račun. Ili pokušajte odjaviti se i ponovno se prijaviti.</value>
@@ -40,7 +40,7 @@
     <value>ID zahtjeva:</value>
   </data>
   <data name="Sorry, you do not have the necessary permissions to access this page." xml:space="preserve">
-    <value>Žao nam je, nemate potrebna dopuštenja za pristup ovoj stranici.</value>
+    <value>Nažalost, nemate potrebna dopuštenja za pristup ovoj stranici.</value>
   </data>
   <data name="The page you are looking for might have been removed, had its name changed, or is temporarily unavailable." xml:space="preserve">
     <value>Stranica koju tražite možda je uklonjena, promijenjeno joj je ime ili je privremeno nedostupna.</value>
@@ -49,7 +49,7 @@
     <value>Pokušaj ponovno</value>
   </data>
   <data name="We&apos;re sorry, something went wrong while processing your request." xml:space="preserve">
-    <value>Žao nam je, došlo je do greške tijekom obrade vašeg zahtjeva.</value>
+    <value>Oprostite, došlo je do greške tijekom obrade vašeg zahtjeva.</value>
   </data>
   <data name="Your browser sent a request that this server could not understand." xml:space="preserve">
     <value>Vaš preglednik poslao je zahtjev koji ovaj poslužitelj nije mogao razumjeti.</value>

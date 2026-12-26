@@ -37,7 +37,7 @@
     <value>Puntuación final</value>
   </data>
   <data name="Incorrect" xml:space="preserve">
-    <value>Incorrect</value>
+    <value>Incorrecto</value>
   </data>
   <data name="No detailed breakdown for this question type." xml:space="preserve">
     <value>No hay un desglose detallado para este tipo de pregunta.</value>

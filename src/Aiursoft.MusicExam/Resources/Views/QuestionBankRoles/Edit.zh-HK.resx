@@ -25,7 +25,7 @@
     <value>返回列表</value>
   </data>
   <data name="If no roles are selected, all papers in this level will be public to all users with exam permissions. Note: This authorization applies to ALL papers under" xml:space="preserve">
-    <value>如未選擇任何角色，此級別的所有試卷將對所有具備考試權限的用戶公開。注意：此授權適用於所有於 @Model.SchoolName - @Model.Level 下的試卷。</value>
+    <value>如未選擇任何角色，此級別的所有試卷將對所有具備考試權限的用戶公開。注意：此授權適用於以下範圍的所有試卷：</value>
   </data>
   <data name="If no roles are selected, this paper will be public to all users with exam permissions." xml:space="preserve">
     <value>如沒有選擇任何角色，此試卷將對所有擁有考試權限的用戶公開。</value>
@@ -43,7 +43,7 @@
     <value>管理題庫角色</value>
   </data>
   <data name="Save Changes" xml:space="preserve">
-    <value>儲存更改</value>
+    <value>儲存變更</value>
   </data>
   <data name="Select Roles Authorized to Access" xml:space="preserve">
     <value>選擇獲授權存取的角色</value>

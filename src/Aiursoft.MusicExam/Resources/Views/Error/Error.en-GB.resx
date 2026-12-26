@@ -34,7 +34,7 @@
     <value>Error.</value>
   </data>
   <data name="If you believe you should have access, please contact your system administrator. Or try signing out and signing in again." xml:space="preserve">
-    <value>If you believe you should have access, please contact your system administrator. Alternatively, try signing out and signing back in again.</value>
+    <value>If you believe you should have access, please contact your system administrator. Or try signing out and signing in again.</value>
   </data>
   <data name="Please check the URL and try again. If you believe this is a server error, please contact support." xml:space="preserve">
     <value>Please check the URL and try again. If you believe this is a server error, please contact support.</value>
@@ -67,7 +67,7 @@
     <value>We&apos;re sorry, something went wrong while processing your request.</value>
   </data>
   <data name="Your browser sent a request that this server could not understand." xml:space="preserve">
-    <value>Your browser sent a request that this server could not comprehend.</value>
+    <value>Your browser sent a request that this server could not understand.</value>
   </data>
 
 </root>

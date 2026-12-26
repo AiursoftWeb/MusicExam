@@ -61,7 +61,7 @@
     <value>28言語への自動AI翻訳で、グローバルな展開を実現。</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
-    <value>自動、AI駆動の28言語への翻訳</value>
+    <value>28言語への自動AI翻訳。</value>
   </data>
   <data name="Available Exams" xml:space="preserve">
     <value>利用可能な試験</value>
@@ -94,7 +94,7 @@
     <value>詳細な分析</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>UTCで専用に開発し、システムが自動的に日付をユーザーのローカルタイムゾーンに変換して表示します。</value>
+    <value>開発はUTCのみで行い、システムが自動的に日付をユーザーのローカルタイムゾーンに変換して表示します。</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Docker化によるデプロイ</value>

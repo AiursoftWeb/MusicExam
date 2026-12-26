@@ -55,7 +55,7 @@
     <value>バックグラウンドジョブ</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
-    <value>Bad Request</value>
+    <value>不正なリクエスト</value>
   </data>
   <data name="Change Avatar" xml:space="preserve">
     <value>アバターを変更</value>
@@ -154,7 +154,7 @@
     <value>レベル権限の管理</value>
   </data>
   <data name="Manage Paper Roles" xml:space="preserve">
-    <value>試験用紙の役割の管理</value>
+    <value>試験用紙のロール管理</value>
   </data>
   <data name="Manage Question Bank Roles" xml:space="preserve">
     <value>問題バンクロールの管理</value>
@@ -199,10 +199,10 @@
     <value>結果</value>
   </data>
   <data name="Result - " xml:space="preserve">
-    <value>結果 -</value>
+    <value>結果 - </value>
   </data>
   <data name="Review - " xml:space="preserve">
-    <value>レビュー -</value>
+    <value>確認 - </value>
   </data>
   <data name="Role Details" xml:space="preserve">
     <value>ロール詳細</value>

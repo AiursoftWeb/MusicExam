@@ -19,13 +19,13 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Are you sure you want to delete your account?" xml:space="preserve">
-    <value>Sunteți sigur că doriți să vă ștergeți contul?</value>
+    <value>Sunteți sigur că doriți să ștergeți contul?</value>
   </data>
   <data name="Cancel" xml:space="preserve">
-    <value>Anulează</value>
+    <value>Anulare</value>
   </data>
   <data name="Danger Zone" xml:space="preserve">
-    <value>Zonă de pericol</value>
+    <value>Zona periculoasă</value>
   </data>
   <data name="Delete Account" xml:space="preserve">
     <value>Șterge contul</value>
@@ -37,7 +37,7 @@
     <value>Această acțiune va șterge definitiv profilul și toate înregistrările examenelor tale de pe serverele noastre. Această acțiune nu poate fi anulată.</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
-    <value>Da, șterge contul meu</value>
+    <value>Da, ștergeți contul meu</value>
   </data>
 
 </root>

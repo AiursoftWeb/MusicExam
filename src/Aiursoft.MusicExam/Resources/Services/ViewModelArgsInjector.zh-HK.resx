@@ -55,7 +55,7 @@
     <value>背景工作</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
-    <value>錯誤請求</value>
+    <value>錯誤的請求</value>
   </data>
   <data name="Change Avatar" xml:space="preserve">
     <value>更改頭像</value>
@@ -118,16 +118,16 @@
     <value>全域管理</value>
   </data>
   <data name="Global Question Bank Management" xml:space="preserve">
-    <value>全球題庫管理</value>
+    <value>全域題庫管理</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
-    <value>全球設定</value>
+    <value>全域設定</value>
   </data>
   <data name="Home" xml:space="preserve">
     <value>首頁</value>
   </data>
   <data name="Index" xml:space="preserve">
-    <value>索引</value>
+    <value>首頁</value>
   </data>
   <data name="Info" xml:space="preserve">
     <value>資訊</value>
@@ -172,7 +172,7 @@
     <value>我的考試歷史</value>
   </data>
   <data name="Not Found" xml:space="preserve">
-    <value>未找到</value>
+    <value>找不到</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
     <value>權限詳情</value>
@@ -187,10 +187,10 @@
     <value>個人檔案</value>
   </data>
   <data name="Profile Settings" xml:space="preserve">
-    <value>檔案設定</value>
+    <value>個人檔案設定</value>
   </data>
   <data name="Question Management" xml:space="preserve">
-    <value>問題管理</value>
+    <value>題目管理</value>
   </data>
   <data name="Register" xml:space="preserve">
     <value>註冊</value>

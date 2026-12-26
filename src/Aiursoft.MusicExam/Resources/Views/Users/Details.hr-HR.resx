@@ -31,13 +31,13 @@
     <value>Vrijeme kreiranja</value>
   </data>
   <data name="Delete this User" xml:space="preserve">
-    <value>Obriši ovog korisnika</value>
+    <value>Izbriši ovog korisnika</value>
   </data>
   <data name="Edit this User" xml:space="preserve">
     <value>Uredi ovog korisnika</value>
   </data>
   <data name="Effective Permissions" xml:space="preserve">
-    <value>Učinkovita dopuštenja</value>
+    <value>Važeća dopuštenja</value>
   </data>
   <data name="Profile Details" xml:space="preserve">
     <value>Detalji profila</value>
@@ -49,7 +49,7 @@
     <value>Ovom korisniku nisu dodijeljene nikakve uloge.</value>
   </data>
   <data name="User Details:" xml:space="preserve">
-    <value>Detalji korisnika:</value>
+    <value>Podaci o korisniku:</value>
   </data>
   <data name="User name" xml:space="preserve">
     <value>Korisničko ime</value>

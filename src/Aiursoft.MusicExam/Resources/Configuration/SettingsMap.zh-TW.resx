@@ -19,13 +19,13 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name=" The link to the brand&apos;s home page." xml:space="preserve">
-    <value>品牌首頁的連結</value>
+    <value>品牌首頁的連結。</value>
   </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
     <value>允許使用者修改暱稱</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
-    <value>允許使用者在個人資料管理頁面中調整暱稱。</value>
+    <value>允許使用者在個人檔案管理頁面中調整其暱稱。</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>品牌首頁網址</value>
@@ -52,10 +52,10 @@
     <value>網站品牌標誌顯示於導覽列與側邊欄。若未設定，將回退至預設標誌。</value>
   </data>
   <data name="The brand name displayed in the footer." xml:space="preserve">
-    <value>頁尾顯示的品牌名稱</value>
+    <value>頁尾顯示的品牌名稱。</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>專案的登錄檔顯示於導覽列與頁尾。支援 jpg、png、svg 格式。</value>
+    <value>專案的標誌顯示於導覽列與頁尾。支援 jpg、png、svg 格式。</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
     <value>專案在前端顯示的名稱。</value>

@@ -22,10 +22,10 @@
     <value>Kéo và thả các mục để sắp xếp lại thứ tự. Nhấn Lưu khi hoàn tất.</value>
   </data>
   <data name="Failed to save order. Please try again." xml:space="preserve">
-    <value>Thất bại khi lưu thứ tự. Vui lòng thử lại.</value>
+    <value>Không thể lưu thứ tự. Vui lòng thử lại.</value>
   </data>
   <data name="Level" xml:space="preserve">
-    <value>Mức</value>
+    <value>Cấp độ</value>
   </data>
   <data name="Manage Display Order" xml:space="preserve">
     <value>Quản lý thứ tự hiển thị</value>

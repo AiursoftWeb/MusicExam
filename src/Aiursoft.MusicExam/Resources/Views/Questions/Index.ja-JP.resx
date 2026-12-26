@@ -22,7 +22,7 @@
     <value>問題を追加</value>
   </data>
   <data name="Are you sure to delete this question?" xml:space="preserve">
-    <value>この質問を削除してもよろしいですか？</value>
+    <value>この問題を削除してもよろしいですか？</value>
   </data>
   <data name="Audio" xml:space="preserve">
     <value>音声</value>
@@ -37,7 +37,7 @@
     <value>編集</value>
   </data>
   <data name="Edit Paper" xml:space="preserve">
-    <value>試験紙を編集</value>
+    <value>試験用紙を編集</value>
   </data>
   <data name="Image" xml:space="preserve">
     <value>画像</value>
@@ -49,7 +49,7 @@
     <value>この学校には試験用紙が見つかりませんでした。</value>
   </data>
   <data name="No questions yet." xml:space="preserve">
-    <value>まだ質問はありません。</value>
+    <value>まだ問題はありません。</value>
   </data>
   <data name="Papers" xml:space="preserve">
     <value>問題用紙</value>

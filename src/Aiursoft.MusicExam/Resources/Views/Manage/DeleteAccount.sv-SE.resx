@@ -25,13 +25,13 @@
     <value>Avbryt</value>
   </data>
   <data name="Danger Zone" xml:space="preserve">
-    <value>Farozon</value>
+    <value>Farlig zon</value>
   </data>
   <data name="Delete Account" xml:space="preserve">
     <value>Ta bort konto</value>
   </data>
   <data name="Delete Account Data" xml:space="preserve">
-    <value>Ta bort kontodata</value>
+    <value>Radera kontodata</value>
   </data>
   <data name="This action will permanently erase your profile and all your exam records from our servers. This action cannot be undone." xml:space="preserve">
     <value>Denna åtgärd raderar permanent din profil och alla dina examensresultat från våra servrar. Denna åtgärd kan inte ångras.</value>

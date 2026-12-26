@@ -37,7 +37,7 @@
     <value>Gestão da Base de Questões Global</value>
   </data>
   <data name="Manage Roles" xml:space="preserve">
-    <value>Gerir Papéis</value>
+    <value>Gerir Funções</value>
   </data>
   <data name="Manage which roles are authorized to access each paper." xml:space="preserve">
     <value>Gerir quais funções têm autorização para aceder a cada prova.</value>

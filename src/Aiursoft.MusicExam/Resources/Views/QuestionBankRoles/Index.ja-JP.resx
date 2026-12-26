@@ -40,7 +40,7 @@
     <value>ロールの管理</value>
   </data>
   <data name="Manage which roles are authorized to access each paper." xml:space="preserve">
-    <value>各ペーパーへのアクセスが許可されたロールを管理します。</value>
+    <value>各試験用紙へのアクセスが許可されたロールを管理します。</value>
   </data>
   <data name="Manage which roles are authorized to access each question bank." xml:space="preserve">
     <value>各問題データベースへのアクセスが許可されたロールを管理します。</value>
@@ -52,7 +52,7 @@
     <value>用紙数</value>
   </data>
   <data name="Paper Title" xml:space="preserve">
-    <value>論文タイトル</value>
+    <value>試験用紙タイトル</value>
   </data>
   <data name="Question Bank Name" xml:space="preserve">
     <value>問題バンク名</value>
@@ -61,7 +61,7 @@
     <value>学校 / レベル</value>
   </data>
   <data name="paper(s)" xml:space="preserve">
-    <value>用紙（複数可）</value>
+    <value>部</value>
   </data>
 
 </root>

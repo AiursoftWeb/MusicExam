@@ -49,7 +49,7 @@
     <value>समाप्त होना</value>
   </data>
   <data name="Free" xml:space="preserve">
-    <value>मुफ्त</value>
+    <value>मुफ़्त</value>
   </data>
   <data name="Manage Users" xml:space="preserve">
     <value>उपयोगकर्ताओं का प्रबंधन</value>
@@ -64,7 +64,7 @@
     <value>भूमिकाएँ</value>
   </data>
   <data name="Usage" xml:space="preserve">
-    <value>उपयोग</value>
+    <value>प्रयोग</value>
   </data>
   <data name="User name" xml:space="preserve">
     <value>उपयोगकर्ता नाम</value>

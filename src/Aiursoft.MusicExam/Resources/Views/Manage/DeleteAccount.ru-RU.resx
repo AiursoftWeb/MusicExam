@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Are you sure you want to delete your account?" xml:space="preserve">
-    <value>Вы уверены, что хотите удалить свой аккаунт?</value>
+    <value>Вы уверены, что хотите удалить свою учетную запись?</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Отмена</value>
@@ -31,7 +31,7 @@
     <value>Удалить аккаунт</value>
   </data>
   <data name="Delete Account Data" xml:space="preserve">
-    <value>Удалить данные учетной записи</value>
+    <value>Удалить данные аккаунта</value>
   </data>
   <data name="This action will permanently erase your profile and all your exam records from our servers. This action cannot be undone." xml:space="preserve">
     <value>Это действие безвозвратно удалит ваш профиль и все ваши записи об экзаменах с наших серверов. Это действие нельзя отменить.</value>

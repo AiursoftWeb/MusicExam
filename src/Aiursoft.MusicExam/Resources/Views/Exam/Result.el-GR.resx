@@ -37,7 +37,7 @@
     <value>Τελικός Βαθμός</value>
   </data>
   <data name="Incorrect" xml:space="preserve">
-    <value>Λανθασμένη</value>
+    <value>Λανθασμένο</value>
   </data>
   <data name="No detailed breakdown for this question type." xml:space="preserve">
     <value>Δεν υπάρχει λεπτομερής ανάλυση για αυτόν τον τύπο ερώτησης.</value>

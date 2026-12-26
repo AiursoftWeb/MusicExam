@@ -49,10 +49,10 @@
     <value>Monitoruj i zarządzaj kolejkami zadań w tle oraz ich stanem wykonywania.</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
-    <value>Monitoruj i zarządzaj kolejkami zadań w tle. Uruchamiaj ręcznie każde zarejestrowane zadanie lub pozwól harmonogramowi uruchamiać je automatycznie.</value>
+    <value>Monitoruj i zarządzaj kolejkami zadań w tle. Uruchamiaj dowolne zarejestrowane zadanie ręcznie lub pozwól harmonogramowi uruchamiać je automatycznie.</value>
   </data>
   <data name="Never executed" xml:space="preserve">
-    <value>Nigdy nie uruchomiono</value>
+    <value>Nigdy nie wykonano</value>
   </data>
   <data name="New Job A" xml:space="preserve">
     <value>Nowe Zadanie A</value>
@@ -61,13 +61,13 @@
     <value>Nowe Zadanie B</value>
   </data>
   <data name="No background jobs are registered. Add jobs using services.AddBackgroundJob&lt;TJob&gt;() in Startup.cs." xml:space="preserve">
-    <value>Nie zarejestrowano żadnych zadań tła. Dodaj zadania, używając services.AddBackgroundJob&lt;TJob&gt;() w pliku Startup.cs.</value>
+    <value>Brak zarejestrowanych zadań w tle. Dodaj zadania, używając services.AddBackgroundJob&lt;TJob&gt;() w pliku Startup.cs.</value>
   </data>
   <data name="No jobs" xml:space="preserve">
     <value>Brak zadań</value>
   </data>
   <data name="No jobs have run in the last hour." xml:space="preserve">
-    <value>Nie uruchomiono żadnych zadań w ciągu ostatniej godziny.</value>
+    <value>Brak zrealizowanych zadań w ciągu ostatniej godziny.</value>
   </data>
   <data name="Pending" xml:space="preserve">
     <value>Oczekujące</value>
@@ -100,7 +100,7 @@
     <value>Uruchom teraz</value>
   </data>
   <data name="last hour" xml:space="preserve">
-    <value>ostatniej godziny</value>
+    <value>ostatnia godzina</value>
   </data>
 
 </root>

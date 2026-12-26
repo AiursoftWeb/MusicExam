@@ -22,7 +22,7 @@
     <value>اسحب وأفلت العناصر لإعادة ترتيبها. انقر على حفظ عند الانتهاء.</value>
   </data>
   <data name="Failed to save order. Please try again." xml:space="preserve">
-    <value>فشل في حفظ الطلب. يُرجى المحاولة مرة أخرى.</value>
+    <value>فشل في حفظ الترتيب. يُرجى المحاولة مرة أخرى.</value>
   </data>
   <data name="Level" xml:space="preserve">
     <value>المستوى</value>

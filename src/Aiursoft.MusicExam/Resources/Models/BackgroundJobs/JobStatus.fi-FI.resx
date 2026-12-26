@@ -28,10 +28,10 @@
     <value>Odottaa</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>Käsittelyssä</value>
+    <value>Käsitellään</value>
   </data>
   <data name="Success" xml:space="preserve">
-    <value>Onnistunut</value>
+    <value>Onnistui</value>
   </data>
 
 </root>

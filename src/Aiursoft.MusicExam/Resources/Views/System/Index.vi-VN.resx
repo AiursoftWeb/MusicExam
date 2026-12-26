@@ -70,7 +70,7 @@
     <value>Chế độ GC</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>Số lượng handle</value>
+    <value>Số lượng Handle</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>Tiêu đề</value>
@@ -94,7 +94,7 @@
     <value>Phương thức</value>
   </data>
   <data name="Migration" xml:space="preserve">
-    <value>Di chuyển</value>
+    <value>Chuyển đổi</value>
   </data>
   <data name="Path" xml:space="preserve">
     <value>Đường dẫn</value>
@@ -103,7 +103,7 @@
     <value>Chờ xử lý: {0}</value>
   </data>
   <data name="Process Architecture" xml:space="preserve">
-    <value>Kiến trúc tiến trình</value>
+    <value>Kiến trúc quy trình</value>
   </data>
   <data name="Property" xml:space="preserve">
     <value>Thuộc tính</value>

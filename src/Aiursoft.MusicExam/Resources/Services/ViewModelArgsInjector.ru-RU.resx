@@ -70,7 +70,7 @@
     <value>Нажмите для входа</value>
   </data>
   <data name="Create Exam Paper" xml:space="preserve">
-    <value>Создать экзаменационный бланк</value>
+    <value>Создать экзаменационную работу</value>
   </data>
   <data name="Create Role" xml:space="preserve">
     <value>Создать роль</value>
@@ -148,7 +148,7 @@
     <value>Управление порядком отображения</value>
   </data>
   <data name="Manage Level Authorization" xml:space="preserve">
-    <value>Управление авторизацией уровней</value>
+    <value>Управление доступом к уровню</value>
   </data>
   <data name="Manage Paper Roles" xml:space="preserve">
     <value>Управление ролями экзаменационных работ</value>

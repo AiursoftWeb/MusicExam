@@ -34,19 +34,19 @@
     <value>Παγκόσμια Διαχείριση</value>
   </data>
   <data name="Global Question Bank Management" xml:space="preserve">
-    <value>Διαχείριση Παγκόσμιας Βάσης Ερωτήσεων</value>
+    <value>Διαχείριση Γενικής Βάσης Ερωτήσεων</value>
   </data>
   <data name="Manage Roles" xml:space="preserve">
     <value>Διαχείριση Ρόλων</value>
   </data>
   <data name="Manage which roles are authorized to access each paper." xml:space="preserve">
-    <value>Διαχείριση των ρόλων που έχουν εξουσία πρόσβασης σε κάθε εργασία.</value>
+    <value>Διαχείριση των ρόλων που έχουν εξουσιοδότηση πρόσβασης σε κάθε εξεταστικό δοκίμιο.</value>
   </data>
   <data name="Manage which roles are authorized to access each question bank." xml:space="preserve">
     <value>Διαχείριση των ρόλων που έχουν εξουσιοδότηση για πρόσβαση σε κάθε βάση ερωτήσεων.</value>
   </data>
   <data name="No roles authorized (Public)" xml:space="preserve">
-    <value>Κανένα ρόλο δεν έχει εξουσιοδότηση (Δημόσιος)</value>
+    <value>Κανένας εξουσιοδοτημένος ρόλος (Δημόσιο)</value>
   </data>
   <data name="Paper Count" xml:space="preserve">
     <value>Αριθμός Δοκιμίων</value>
@@ -61,7 +61,7 @@
     <value>Σχολείο / Επίπεδο</value>
   </data>
   <data name="paper(s)" xml:space="preserve">
-    <value>εργασία(ες)</value>
+    <value>δοκίμιο(α)</value>
   </data>
 
 </root>

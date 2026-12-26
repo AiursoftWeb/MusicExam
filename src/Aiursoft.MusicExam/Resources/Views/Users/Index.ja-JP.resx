@@ -64,7 +64,7 @@
     <value>ロール</value>
   </data>
   <data name="Usage" xml:space="preserve">
-    <value>使用状況</value>
+    <value>利用回数</value>
   </data>
   <data name="User name" xml:space="preserve">
     <value>ユーザー名</value>
