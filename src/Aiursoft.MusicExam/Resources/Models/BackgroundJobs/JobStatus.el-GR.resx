@@ -25,10 +25,10 @@
     <value>Απέτυχε</value>
   </data>
   <data name="Pending" xml:space="preserve">
-    <value>Σε εκκρεμότητα</value>
+    <value>Σε αναμονή</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>Σε Επεξεργασία</value>
+    <value>Επεξεργασία</value>
   </data>
   <data name="Success" xml:space="preserve">
     <value>Επιτυχία</value>

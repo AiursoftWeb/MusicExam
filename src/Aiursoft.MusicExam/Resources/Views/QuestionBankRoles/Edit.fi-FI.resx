@@ -22,7 +22,7 @@
     <value>Pääsyohjaus kohteelle</value>
   </data>
   <data name="Back to List" xml:space="preserve">
-    <value>Takaisin luetteloon</value>
+    <value>Takaisin listaan</value>
   </data>
   <data name="If no roles are selected, all papers in this level will be public to all users with exam permissions. Note: This authorization applies to ALL papers under" xml:space="preserve">
     <value>Jos roolia ei valita, kaikki tämän tason kokeet ovat julkaistuja kaikille käyttäjille, joilla on koekäyttöoikeudet. Huom: Tämä käyttöoikeus koskee KAIKKIA tätä koulun tason alaisia kokeita.</value>

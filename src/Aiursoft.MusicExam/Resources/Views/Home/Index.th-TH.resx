@@ -166,7 +166,7 @@
     <value>นี่คือบางส่วนของคำตอบที่คุณอาจกำลังมองหา</value>
   </data>
   <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
-    <value>นี่คือสิ่งที่นักพัฒนาจากชุมชนของเรามีจะบอก</value>
+    <value>นี่คือสิ่งที่นักพัฒนาจากชุมชนของเราพูดถึงเรา</value>
   </data>
   <data name="How can I get support?" xml:space="preserve">
     <value>ฉันจะได้รับการสนับสนุนได้อย่างไร?</value>
@@ -196,7 +196,7 @@
     <value>มาร์กดาวน์เป็นเอชทีเอ็มแอล</value>
   </data>
   <data name="Master Your Music Theory" xml:space="preserve">
-    <value>ควบคุมทฤษฎีดนตรีของคุณให้แม่นยำ</value>
+    <value>ฝึกฝนทฤษฎีดนตรีให้เชี่ยวชาญ</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>โมเดลจะได้รับการตรวจสอบความถูกต้องทั้งในด้านไคลเอนต์และเซิร์ฟเวอร์โดยอิงจาก annotation ข้อมูล</value>
@@ -256,7 +256,7 @@
     <value>เลือกโรงเรียนและระดับชั้นของคุณเพื่อเริ่มฝึกฝน</value>
   </data>
   <data name="Sharpen your sight-singing skills with a vast library of melodies and interactive exercises." xml:space="preserve">
-    <value>พัฒนาทักษะการร้องตามโน้ตด้วยห้องสมุดเมโลดี้จำนวนมากและแบบฝึกหัดแบบโต้ตอบ</value>
+    <value>พัฒนาทักษะการอ่านโน้ตพร้อมร้องด้วยคลังทำนองเพลงขนาดใหญ่และแบบฝึกหัดแบบโต้ตอบ</value>
   </data>
   <data name="Sight-Singing Practice" xml:space="preserve">
     <value>การฝึกร้องตามโน้ต</value>

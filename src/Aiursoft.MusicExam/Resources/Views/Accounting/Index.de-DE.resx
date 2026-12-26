@@ -31,7 +31,7 @@
     <value>Neue Benutzer (letzte 30 Tage)</value>
   </data>
   <data name="Paid Members" xml:space="preserve">
-    <value>Bezahlte Mitglieder</value>
+    <value>Zahlende Mitglieder</value>
   </data>
   <data name="Quizzes Taken" xml:space="preserve">
     <value>Abgelegte Tests</value>

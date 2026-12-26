@@ -22,7 +22,7 @@
     <value>항목을 끌어다 놓아 순서를 변경하세요. 완료되면 저장을 클릭하세요.</value>
   </data>
   <data name="Failed to save order. Please try again." xml:space="preserve">
-    <value>주문을 저장하는 데 실패했습니다. 다시 시도해 주세요.</value>
+    <value>순서를 저장하는 데 실패했습니다. 다시 시도해 주세요.</value>
   </data>
   <data name="Level" xml:space="preserve">
     <value>단계</value>
@@ -31,7 +31,7 @@
     <value>표시 순서 관리</value>
   </data>
   <data name="Order saved successfully!" xml:space="preserve">
-    <value>주문이 성공적으로 저장되었습니다!</value>
+    <value>순서가 성공적으로 저장되었습니다!</value>
   </data>
   <data name="Papers" xml:space="preserve">
     <value>문제지</value>

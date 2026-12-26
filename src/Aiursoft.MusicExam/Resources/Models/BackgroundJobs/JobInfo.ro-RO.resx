@@ -28,16 +28,16 @@
     <value>ID Job</value>
   </data>
   <data name="Job Name" xml:space="preserve">
-    <value>Denumirea jobului</value>
+    <value>Numele sarcinii</value>
   </data>
   <data name="Queue Name" xml:space="preserve">
-    <value>Numele cozii</value>
+    <value>Nume coadă</value>
   </data>
   <data name="Queued at" xml:space="preserve">
-    <value>Programat la</value>
+    <value>În coadă la</value>
   </data>
   <data name="Service type" xml:space="preserve">
-    <value>Tip serviciu</value>
+    <value>Tip de serviciu</value>
   </data>
   <data name="Started at" xml:space="preserve">
     <value>Început la</value>

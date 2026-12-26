@@ -37,7 +37,7 @@
     <value>वैश्विक प्रश्न बैंक प्रबंधन</value>
   </data>
   <data name="Manage Roles" xml:space="preserve">
-    <value>भूमिकाओं का प्रबंधन करें</value>
+    <value>भूमिकाएँ प्रबंधित करें</value>
   </data>
   <data name="Manage which roles are authorized to access each paper." xml:space="preserve">
     <value>प्रत्येक पेपर के एक्सेस के लिए अधिकृत कौन सी भूमिकाएं हैं, उनका प्रबंधन करें।</value>

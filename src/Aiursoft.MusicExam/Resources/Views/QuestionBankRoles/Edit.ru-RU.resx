@@ -34,10 +34,10 @@
     <value>Если роли не выбраны, этот банк вопросов будет доступен всем пользователям с разрешениями на экзамены.</value>
   </data>
   <data name="Manage Level Authorization" xml:space="preserve">
-    <value>Управление авторизацией уровня</value>
+    <value>Управление доступом к уровню</value>
   </data>
   <data name="Manage Paper Roles" xml:space="preserve">
-    <value>Управление ролями для бумаги</value>
+    <value>Управление ролями экзаменационных работ</value>
   </data>
   <data name="Manage Question Bank Roles" xml:space="preserve">
     <value>Управление ролями банка вопросов</value>
@@ -46,7 +46,7 @@
     <value>Сохранить изменения</value>
   </data>
   <data name="Select Roles Authorized to Access" xml:space="preserve">
-    <value>Выберите роли, которым разрешено доступ</value>
+    <value>Выберите роли, которым разрешён доступ</value>
   </data>
 
 </root>

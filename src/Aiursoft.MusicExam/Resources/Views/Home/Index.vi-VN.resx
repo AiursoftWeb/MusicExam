@@ -220,7 +220,7 @@
     <value>Tích hợp OpenID Connect</value>
   </data>
   <data name="Practice anytime, anywhere. Our platform is fully responsive and works on all your devices." xml:space="preserve">
-    <value>Luyện tập bất cứ lúc nào, bất cứ nơi đâu. Nền tảng của chúng tôi hoàn toàn phản hồi và hoạt động trên tất cả thiết bị của bạn.</value>
+    <value>Luyện tập bất cứ lúc nào, bất cứ nơi đâu. Nền tảng của chúng tôi hoàn toàn tương thích đa thiết bị và hoạt động mượt mà trên mọi thiết bị của bạn.</value>
   </data>
   <data name="Practice with thousands of questions from official sources, covering all levels and topics." xml:space="preserve">
     <value>Luyện tập với hàng ngàn câu hỏi từ các nguồn chính thức, bao gồm tất cả các cấp độ và chủ đề.</value>
@@ -256,10 +256,10 @@
     <value>Chọn trường và cấp độ của bạn để bắt đầu luyện tập</value>
   </data>
   <data name="Sharpen your sight-singing skills with a vast library of melodies and interactive exercises." xml:space="preserve">
-    <value>Rèn luyện kỹ năng hát nhạc nhìn với kho nhạc khổng lồ và các bài tập tương tác.</value>
+    <value>Rèn luyện kỹ năng xướng âm với kho giai điệu phong phú và các bài tập tương tác.</value>
   </data>
   <data name="Sight-Singing Practice" xml:space="preserve">
-    <value>Luyện tập đọc nhạc sight-singing</value>
+    <value>Luyện tập xướng âm</value>
   </data>
   <data name="Simulate the real exam environment with timed mock tests and get a feel for the actual challenge." xml:space="preserve">
     <value>Mô phỏng môi trường thi thực tế với các bài kiểm tra mô phỏng có giới hạn thời gian và cảm nhận được thử thách thực sự.</value>
@@ -316,7 +316,7 @@
     <value>Những gì nhà phát triển của chúng tôi nói</value>
   </data>
   <data name="Why choose Music Exam Platform?" xml:space="preserve">
-    <value>Tại sao chọn Music Exam Platform?</value>
+    <value>Tại sao nên chọn Nền tảng Thi Âm nhạc?</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>Tại sao nên sử dụng Mẫu Aiursoft?</value>

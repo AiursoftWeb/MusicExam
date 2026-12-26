@@ -25,10 +25,10 @@
     <value>العودة إلى القائمة</value>
   </data>
   <data name="If no roles are selected, all papers in this level will be public to all users with exam permissions. Note: This authorization applies to ALL papers under" xml:space="preserve">
-    <value>إذا لم تُختار أي أدوار، فسيكون جميع الأوراق في هذا المستوى متاحًا للجميع من المستخدمين ذوي صلاحيات الامتحان. ملاحظة: تنطبق هذه الصلاحية على جميع الأوراق تحت @Model.SchoolName - @Model.Level.</value>
+    <value>إذا لم يتم اختيار أي أدوار، فستكون جميع الأوراق في هذا المستوى متاحة لجميع المستخدمين ذوي صلاحيات الامتحان. ملاحظة: تنطبق هذه الصلاحية على جميع الأوراق ضمن</value>
   </data>
   <data name="If no roles are selected, this paper will be public to all users with exam permissions." xml:space="preserve">
-    <value>إذا لم تُختار أي أدوار، فسيكون هذا الامتحان متاحًا للجميع من المستخدمين الذين لديهم صلاحيات الامتحان.</value>
+    <value>إذا لم يتم اختيار أي أدوار، فستكون هذه الورقة متاحة لجميع المستخدمين ذوي صلاحيات الامتحان.</value>
   </data>
   <data name="If no roles are selected, this question bank will be public to all users with exam permissions." xml:space="preserve">
     <value>إذا لم تُحدد أي أدوار، فسيصبح هذا المخزن العام متاحًا لجميع المستخدمين الذين لديهم صلاحيات الامتحان.</value>

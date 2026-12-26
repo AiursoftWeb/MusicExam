@@ -22,7 +22,7 @@
     <value>別の選択肢を追加</value>
   </data>
   <data name="Add Question" xml:space="preserve">
-    <value>質問を追加</value>
+    <value>問題を追加</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>キャンセル</value>
@@ -31,19 +31,19 @@
     <value>解答の説明。</value>
   </data>
   <data name="Is Correct Answer" xml:space="preserve">
-    <value>正解です</value>
+    <value>正解</value>
   </data>
   <data name="Option Content" xml:space="preserve">
     <value>選択肢の内容</value>
   </data>
   <data name="Option Media (Optional)" xml:space="preserve">
-    <value>オプションメディア（オプション）</value>
+    <value>選択肢のメディア（任意）</value>
   </data>
   <data name="Options" xml:space="preserve">
     <value>選択肢</value>
   </data>
   <data name="Question Media (Optional)" xml:space="preserve">
-    <value>問題メディア（オプション）</value>
+    <value>問題のメディア（任意）</value>
   </data>
 
 </root>

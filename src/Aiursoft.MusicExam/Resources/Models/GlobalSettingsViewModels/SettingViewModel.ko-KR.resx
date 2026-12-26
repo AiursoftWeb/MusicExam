@@ -31,7 +31,7 @@
     <value>설명</value>
   </data>
   <data name="Is Configured" xml:space="preserve">
-    <value>구성 여부</value>
+    <value>설정 여부</value>
   </data>
   <data name="Is Overridden By Config" xml:space="preserve">
     <value>설정값으로 덮어쓰기됨</value>
@@ -40,13 +40,13 @@
     <value>키</value>
   </data>
   <data name="Max Size (MB)" xml:space="preserve">
-    <value>최대 크기(MB)</value>
+    <value>최대 크기 (MB)</value>
   </data>
   <data name="Name" xml:space="preserve">
     <value>이름</value>
   </data>
   <data name="Subfolder" xml:space="preserve">
-    <value>서브폴더</value>
+    <value>하위 폴더</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
     <value>{0}은(는) 필수입니다.</value>

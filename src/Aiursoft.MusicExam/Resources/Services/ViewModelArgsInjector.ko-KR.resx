@@ -37,7 +37,7 @@
     <value>활성 사용자 통계</value>
   </data>
   <data name="Add New Question" xml:space="preserve">
-    <value>새 질문 추가</value>
+    <value>새 문제 추가</value>
   </data>
   <data name="Admin" xml:space="preserve">
     <value>관리자</value>
@@ -136,7 +136,7 @@
     <value>내부 서버 오류</value>
   </data>
   <data name="Lockout" xml:space="preserve">
-    <value>잠금</value>
+    <value>계정 잠금</value>
   </data>
   <data name="Login" xml:space="preserve">
     <value>로그인</value>
@@ -157,7 +157,7 @@
     <value>시험지 역할 관리</value>
   </data>
   <data name="Manage Question Bank Roles" xml:space="preserve">
-    <value>질문은행 역할 관리</value>
+    <value>문제은행 역할 관리</value>
   </data>
   <data name="Manage Questions" xml:space="preserve">
     <value>문제 관리</value>
@@ -199,10 +199,10 @@
     <value>결과</value>
   </data>
   <data name="Result - " xml:space="preserve">
-    <value>결과 -</value>
+    <value>결과 - </value>
   </data>
   <data name="Review - " xml:space="preserve">
-    <value>검토 -</value>
+    <value>검토 - </value>
   </data>
   <data name="Role Details" xml:space="preserve">
     <value>역할 상세 정보</value>

@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>支持长时间运行的任务（如邮件或AI）的“Fire-and-forget”功能，配备用于队列管理、并行处理和取消的GUI。</value>
+    <value>支持“即发即弃”的长运行任务（如邮件发送或 AI 推理），内置队列管理、并行处理及任务取消的可视化面板。</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
     <value>内置基于角色的访问控制（RBAC）系统，用于细粒度权限管理。</value>
@@ -100,7 +100,7 @@
     <value>全面题库，真实模拟考试，详细分析</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
-    <value>一致性验证</value>
+    <value>前后端一致性验证</value>
   </data>
   <data name="Cross-Platform Access" xml:space="preserve">
     <value>跨平台访问</value>
@@ -199,7 +199,7 @@
     <value>掌握你的音乐理论</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
-    <value>模型会根据数据注解在客户端和服务器端进行验证。</value>
+    <value>基于数据注解 (Data Annotations)，自动实现客户端与服务端的双重逻辑验证。</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
     <value>多数据库提供程序支持</value>
@@ -259,13 +259,13 @@
     <value>通过海量旋律库和互动练习，提升你的视唱能力。</value>
   </data>
   <data name="Sight-Singing Practice" xml:space="preserve">
-    <value>视唱练耳练习</value>
+    <value>视唱练习</value>
   </data>
   <data name="Simulate the real exam environment with timed mock tests and get a feel for the actual challenge." xml:space="preserve">
     <value>通过限时模拟考试，模拟真实的考试环境，感受实际的挑战。</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
-    <value>智能配置覆盖</value>
+    <value>智能配置优先级</value>
   </data>
   <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>智能暗黑模式可自动适配用户的系统设置。</value>
@@ -280,7 +280,7 @@
     <value>开始新项目</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>支持环境变量和基于数据库的设置，环境变量会自动获得优先级，以实现无缝覆盖。</value>
+    <value>支持环境变量与数据库配置双重驱动，环境变量自动拥有更高优先级，实现无缝覆盖。</value>
   </data>
   <data name="Technical Lead" xml:space="preserve">
     <value>技术负责人</value>

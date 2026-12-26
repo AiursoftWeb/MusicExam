@@ -28,19 +28,19 @@
     <value>回答の解説。</value>
   </data>
   <data name="Is Correct Answer" xml:space="preserve">
-    <value>正解です</value>
+    <value>正解</value>
   </data>
   <data name="Option Content" xml:space="preserve">
     <value>選択肢の内容</value>
   </data>
   <data name="Option Media (Optional)" xml:space="preserve">
-    <value>オプションメディア（任意）</value>
+    <value>選択肢のメディア（任意）</value>
   </data>
   <data name="Options" xml:space="preserve">
     <value>選択肢</value>
   </data>
   <data name="Question Media (Optional)" xml:space="preserve">
-    <value>問題メディア（オプション）</value>
+    <value>問題のメディア（任意）</value>
   </data>
   <data name="Save Changes" xml:space="preserve">
     <value>変更を保存</value>

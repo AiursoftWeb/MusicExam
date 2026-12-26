@@ -22,7 +22,7 @@
     <value>アイテムをドラッグアンドドロップして並べ替えます。完了したら「保存」をクリックしてください。</value>
   </data>
   <data name="Failed to save order. Please try again." xml:space="preserve">
-    <value>注文の保存に失敗しました。もう一度お試しください。</value>
+    <value>表示順の保存に失敗しました。もう一度お試しください。</value>
   </data>
   <data name="Level" xml:space="preserve">
     <value>レベル</value>
@@ -31,7 +31,7 @@
     <value>表示順の管理</value>
   </data>
   <data name="Order saved successfully!" xml:space="preserve">
-    <value>注文が正常に保存されました！</value>
+    <value>表示順を保存しました！</value>
   </data>
   <data name="Papers" xml:space="preserve">
     <value>問題集</value>

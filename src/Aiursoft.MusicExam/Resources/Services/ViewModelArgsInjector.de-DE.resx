@@ -31,10 +31,10 @@
     <value>Aktive Benutzer</value>
   </data>
   <data name="Active Users Details" xml:space="preserve">
-    <value>Aktive Nutzerdetails</value>
+    <value>Details zu aktiven Benutzern</value>
   </data>
   <data name="Active Users Statistics" xml:space="preserve">
-    <value>Aktive Nutzerstatistiken</value>
+    <value>Statistiken zu aktiven Benutzern</value>
   </data>
   <data name="Add New Question" xml:space="preserve">
     <value>Neue Frage hinzufügen</value>
@@ -55,7 +55,7 @@
     <value>Hintergrundaufgaben</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
-    <value>Ungültige Anfrage</value>
+    <value>Ungültige Anforderung</value>
   </data>
   <data name="Change Avatar" xml:space="preserve">
     <value>Avatar ändern</value>
@@ -148,13 +148,13 @@
     <value>Verwalten</value>
   </data>
   <data name="Manage Display Order" xml:space="preserve">
-    <value>Anzeigeordnung verwalten</value>
+    <value>Anzeigereihenfolge verwalten</value>
   </data>
   <data name="Manage Level Authorization" xml:space="preserve">
     <value>Ebenenberechtigungen verwalten</value>
   </data>
   <data name="Manage Paper Roles" xml:space="preserve">
-    <value>Verwaltung von Papierrollen</value>
+    <value>Prüfungsrollen verwalten</value>
   </data>
   <data name="Manage Question Bank Roles" xml:space="preserve">
     <value>Fragebank-Rollen verwalten</value>

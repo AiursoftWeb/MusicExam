@@ -31,7 +31,7 @@
     <value>設定済み</value>
   </data>
   <data name="Configured - enter a new value to replace" xml:space="preserve">
-    <value>設定済み - 置き換えには新しい値を入力してください</value>
+    <value>設定済み - 置き換えるには新しい値を入力してください</value>
   </data>
   <data name="Confirm Reset" xml:space="preserve">
     <value>リセットの確認</value>

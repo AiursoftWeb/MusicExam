@@ -22,7 +22,7 @@
     <value>Adgangskontrol til</value>
   </data>
   <data name="Back to List" xml:space="preserve">
-    <value>Tilbage til liste</value>
+    <value>Tilbage til listen</value>
   </data>
   <data name="If no roles are selected, all papers in this level will be public to all users with exam permissions. Note: This authorization applies to ALL papers under" xml:space="preserve">
     <value>Hvis ingen roller er valgt, vil alle opgaver på dette niveau være offentlige for alle brugere med eksamensrettigheder. Bemærk: Denne tilladelse gælder for ALLE opgaver under</value>

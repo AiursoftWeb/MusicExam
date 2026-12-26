@@ -28,7 +28,7 @@
     <value>In attesa</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>In elaborazione</value>
+    <value>Elaborazione</value>
   </data>
   <data name="Success" xml:space="preserve">
     <value>Successo</value>

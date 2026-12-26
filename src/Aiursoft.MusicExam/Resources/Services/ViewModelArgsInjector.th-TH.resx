@@ -73,7 +73,7 @@
     <value>คลิกเพื่อเข้าสู่ระบบ</value>
   </data>
   <data name="Create Exam Paper" xml:space="preserve">
-    <value>สร้างกระดาษข้อสอบ</value>
+    <value>สร้างชุดข้อสอบ</value>
   </data>
   <data name="Create Role" xml:space="preserve">
     <value>สร้างบทบาท</value>
@@ -133,10 +133,10 @@
     <value>ข้อมูล</value>
   </data>
   <data name="Internal Server Error" xml:space="preserve">
-    <value>ข้อผิดพลาดภายในเซิร์ฟเวอร์</value>
+    <value>ข้อผิดพลาดของเซิร์ฟเวอร์ภายใน</value>
   </data>
   <data name="Lockout" xml:space="preserve">
-    <value>การถูกระงับการใช้งาน</value>
+    <value>บล็อกการเข้าถึง</value>
   </data>
   <data name="Login" xml:space="preserve">
     <value>เข้าสู่ระบบ</value>
@@ -154,10 +154,10 @@
     <value>จัดการสิทธิ์ระดับ</value>
   </data>
   <data name="Manage Paper Roles" xml:space="preserve">
-    <value>จัดการบทบาทกระดาษ</value>
+    <value>จัดการบทบาทของข้อสอบ</value>
   </data>
   <data name="Manage Question Bank Roles" xml:space="preserve">
-    <value>จัดการบทบาทธนาคารคำถาม</value>
+    <value>จัดการบทบาทของคลังข้อสอบ</value>
   </data>
   <data name="Manage Questions" xml:space="preserve">
     <value>จัดการคำถาม</value>
@@ -175,7 +175,7 @@
     <value>ไม่พบ</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
-    <value>รายละเอียดสิทธิ์</value>
+    <value>รายละเอียดสิทธิ์การใช้งาน</value>
   </data>
   <data name="Permissions" xml:space="preserve">
     <value>สิทธิ์การเข้าถึง</value>
@@ -199,10 +199,10 @@
     <value>ผลลัพธ์</value>
   </data>
   <data name="Result - " xml:space="preserve">
-    <value>ผลลัพธ์ -</value>
+    <value>ผลลัพธ์ - </value>
   </data>
   <data name="Review - " xml:space="preserve">
-    <value>ตรวจสอบ -</value>
+    <value>ทบทวน - </value>
   </data>
   <data name="Role Details" xml:space="preserve">
     <value>รายละเอียดบทบาท</value>

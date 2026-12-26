@@ -31,7 +31,7 @@
     <value>रद्द किया गया</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>अलग-अलग कतारों में परीक्षण कार्य बनाता है (15-30 सेकंड का नींद, 10% असफलता दर)। अलग-अलग कतारों में कार्य समानांतर रूप से चलते हैं।</value>
+    <value>अलग-अलग कतारों में परीक्षण कार्य बनाता है (15-30 सेकंड का विराम, 10% विफलता दर)। अलग-अलग कतारों में कार्य समानांतर रूप से चलते हैं।</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>असफल</value>
@@ -43,13 +43,13 @@
     <value>कार्य नाम</value>
   </data>
   <data name="Last run" xml:space="preserve">
-    <value>अंतिम चाल</value>
+    <value>अंतिम निष्पादन</value>
   </data>
   <data name="Monitor and manage background job queues and their execution status." xml:space="preserve">
     <value>बैकग्राउंड जॉब कतारों और उनके निष्पादन स्थिति को मॉनिटर और प्रबंधित करें।</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
-    <value>पृष्ठभूमि कार्य कतारों का निरीक्षण और प्रबंधन करें। किसी भी पंजीकृत कार्य को मैन्युअल रूप से ट्रिगर करें या स्केड्यूलर को इसे स्वतः चलने दें।</value>
+    <value>बैकग्राउंड जॉब क्यू की निगरानी और प्रबंधन करें। कोई भी पंजीकृत जॉब को मैन्युअली ट्रिगर करें या स्केड्यूलर को इसे स्वचालित रूप से चलने दें।</value>
   </data>
   <data name="Never executed" xml:space="preserve">
     <value>कभी निष्पादित नहीं हुआ</value>
@@ -76,16 +76,16 @@
     <value>प्रोसेसिंग</value>
   </data>
   <data name="Queue" xml:space="preserve">
-    <value>पंक्ति</value>
+    <value>कतार</value>
   </data>
   <data name="Queue Name" xml:space="preserve">
     <value>कतार का नाम</value>
   </data>
   <data name="Queued At" xml:space="preserve">
-    <value>रन करने का समय</value>
+    <value>कतार में जोड़े जाने का समय</value>
   </data>
   <data name="Recent Execution History" xml:space="preserve">
-    <value>हालिया निष्पादन इतिहास</value>
+    <value>नवीन कार्यकारी इतिहास</value>
   </data>
   <data name="Registered Jobs" xml:space="preserve">
     <value>पंजीकृत कार्य</value>
@@ -100,7 +100,7 @@
     <value>अभी ट्रिगर करें</value>
   </data>
   <data name="last hour" xml:space="preserve">
-    <value>पिछले एक घंटे</value>
+    <value>पिछले घंटे</value>
   </data>
 
 </root>

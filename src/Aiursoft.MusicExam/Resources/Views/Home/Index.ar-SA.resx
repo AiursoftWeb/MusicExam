@@ -43,7 +43,7 @@
     <value>الترجمات المدعومة بالذكاء الاصطناعي</value>
   </data>
   <data name="Achieve more with Aiursoft Template" xml:space="preserve">
-    <value>احقق المزيد مع قالب Aiursoft</value>
+    <value>حقّق المزيد مع قالب Aiursoft</value>
   </data>
   <data name="Aiursoft Template is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
     <value>يُعتبر قالب Aiursoft خيارنا النهائي لمشاريع المؤسسات! فهو مصمم خصيصًا للمطورين، ويتميز بخفته مع قوته. يمكننا تخطي جميع الإجراءات الروتينية للمصادقة وإدارة المستخدمين.</value>
@@ -85,7 +85,7 @@
     <value>إدارة المستخدمين المدمجة</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
-    <value>يأتي مع دعم Docker لDeployment مبسطة وثابتة.</value>
+    <value>يأتي مع دعم Docker لنشر مبسط ومتسق.</value>
   </data>
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
     <value>يأتي مع دعم كامل لـ Docker لنشر مبسط وموثوق ومتناسق.</value>
@@ -97,7 +97,7 @@
     <value>مكتبة أسئلة شاملة</value>
   </data>
   <data name="Comprehensive Question Bank, Realistic Mock Exams, Detailed Analytics." xml:space="preserve">
-    <value>مكتبة أسئلة شاملة، امتحانات وهمية واقعية، تحليلات مفصلة</value>
+    <value>بنك أسئلة شامل، اختبارات تجريبية واقعية، تحليلات مفصلة.</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
     <value>التحقق من الاتساق</value>
@@ -121,7 +121,7 @@
     <value>معبأ في حاويات للنشر</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>مُحَوَّل إلى دوكير لDeployment سهل</value>
+    <value>مُعبّأ في حاويات Docker لنشر سهل</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>شريط التنقل الديناميكي</value>
@@ -202,7 +202,7 @@
     <value>يتم التحقق من النماذج على الطرفين العميل والخادم بناءً على ملاحظات البيانات.</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
-    <value>دعم مزود قواعد البيانات متعددة</value>
+    <value>دعم مزودي قواعد البيانات المتعددين</value>
   </data>
   <data name="Multiple Database Support" xml:space="preserve">
     <value>دعم قواعد بيانات متعددة</value>
@@ -223,7 +223,7 @@
     <value>تدرّب في أي وقت وفي أي مكان. منصتنا متجاوبة بالكامل وتعمل على جميع أجهزتك.</value>
   </data>
   <data name="Practice with thousands of questions from official sources, covering all levels and topics." xml:space="preserve">
-    <value>مارس مع آلاف الأسئلة من المصادر الرسمية، تغطي جميع المستويات والمواضيع.</value>
+    <value>تدرّب على آلاف الأسئلة من مصادر رسمية، تغطي جميع المستويات والمواضيع.</value>
   </data>
   <data name="Progress" xml:space="preserve">
     <value>التقدم</value>
@@ -235,7 +235,7 @@
     <value>اقرأ المستند</value>
   </data>
   <data name="Realistic Mock Exams" xml:space="preserve">
-    <value>امتحانات وهمية واقعية</value>
+    <value>اختبارات تجريبية واقعية</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>تصميم متجاوب</value>
@@ -256,13 +256,13 @@
     <value>اختر مدرستك ومستواك لبدء التدريب</value>
   </data>
   <data name="Sharpen your sight-singing skills with a vast library of melodies and interactive exercises." xml:space="preserve">
-    <value>حَدِّد مهاراتك في الغناء من الورق باستخدام مكتبة واسعة من الألحان والتمارين التفاعلية.</value>
+    <value>اصقل مهاراتك في الغناء بالنظر (الصولفيج) باستخدام مكتبة واسعة من الألحان والتمارين التفاعلية.</value>
   </data>
   <data name="Sight-Singing Practice" xml:space="preserve">
-    <value>تمارين الغناء من الورق</value>
+    <value>تمارين الغناء بالنظر (الصولفيج)</value>
   </data>
   <data name="Simulate the real exam environment with timed mock tests and get a feel for the actual challenge." xml:space="preserve">
-    <value>نمّم بيئة الامتحان الفعلية باستخدام اختبارات وهمية موقتة واحسِس بواقع التحدي الحقيقي.</value>
+    <value>حاكِ بيئة الامتحان الحقيقية باستخدام اختبارات تجريبية مؤقتة واختبر التحدي الفعلي.</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>تجاوزات الإعداد الذكية</value>
@@ -280,7 +280,7 @@
     <value>بدء مشروع جديد</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>يدعم كلًا من متغيرات البيئة والإعدادات المخزنة في قاعدة البيانات، مع إعطاء الأولوية التلقائية لمتغيرات البيئة لضمان التفادي السلس.</value>
+    <value>يدعم كلًا من متغيرات البيئة والإعدادات المخزنة في قاعدة البيانات، مع إعطاء الأولوية التلقائية لمتغيرات البيئة لتمكين التجاوزات السلسة.</value>
   </data>
   <data name="Technical Lead" xml:space="preserve">
     <value>القائد التقني</value>

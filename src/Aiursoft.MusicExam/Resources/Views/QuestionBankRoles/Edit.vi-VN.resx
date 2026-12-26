@@ -22,7 +22,7 @@
     <value>Kiểm soát truy cập cho</value>
   </data>
   <data name="Back to List" xml:space="preserve">
-    <value>Quay lại danh sách</value>
+    <value>Quay lại Danh sách</value>
   </data>
   <data name="If no roles are selected, all papers in this level will be public to all users with exam permissions. Note: This authorization applies to ALL papers under" xml:space="preserve">
     <value>Nếu không có vai trò nào được chọn, tất cả các đề thi ở cấp độ này sẽ công khai với mọi người dùng có quyền thi. Lưu ý: Quyền hạn này áp dụng cho TẤT CẢ các đề thi thuộc về</value>
@@ -43,7 +43,7 @@
     <value>Quản lý vai trò kho câu hỏi</value>
   </data>
   <data name="Save Changes" xml:space="preserve">
-    <value>Lưu thay đổi</value>
+    <value>Lưu Thay Đổi</value>
   </data>
   <data name="Select Roles Authorized to Access" xml:space="preserve">
     <value>Chọn vai trò được ủy quyền truy cập</value>

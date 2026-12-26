@@ -22,7 +22,7 @@
     <value>Cancelado</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>Falhou</value>
+    <value>Falhado</value>
   </data>
   <data name="Pending" xml:space="preserve">
     <value>Pendente</value>

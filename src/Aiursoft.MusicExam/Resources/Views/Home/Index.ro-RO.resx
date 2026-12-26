@@ -46,7 +46,7 @@
     <value>Realizați mai multe cu Aiursoft Template</value>
   </data>
   <data name="Aiursoft Template is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
-    <value>Aiursoft Template este alegerea noastră definitivă pentru proiectele enterprise! Este construit pentru dezvoltatori și este ușor, dar puternic. Putem sărim peste toate secțiunile repetitive pentru autentificare și managementul utilizatorilor.</value>
+    <value>Aiursoft Template este alegerea noastră definitivă pentru proiectele enterprise! Este construit pentru dezvoltatori și este ușor, dar puternic. Putem sări peste tot codul repetitiv pentru autentificare și gestionarea utilizatorilor.</value>
   </data>
   <data name="All content is based on the official curriculum of major music conservatories." xml:space="preserve">
     <value>Toate conținuturile se bazează pe curriculumul oficial al principalelor conservatoare de muzică.</value>
@@ -100,7 +100,7 @@
     <value>Bază de date extinsă de întrebări, simulări realiste de examene, analitici detaliate</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
-    <value>Validare de coerentă</value>
+    <value>Validare de consistență</value>
   </data>
   <data name="Cross-Platform Access" xml:space="preserve">
     <value>Acces Cross-Platform</value>
@@ -127,7 +127,7 @@
     <value>Bara de Navigare Dinamică</value>
   </data>
   <data name="Easily switch between database providers, including SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
-    <value>Schimba ușor între furnizorii de baze de date, inclusiv SQLite, MySQL, SQL Server și o bază de date în memorie pentru testare.</value>
+    <value>Schimbă ușor între furnizorii de baze de date, inclusiv SQLite, MySQL, SQL Server și o bază de date în memorie pentru testare.</value>
   </data>
   <data name="Easily switch between providers like SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
     <value>Comută cu ușurință între furnizori precum SQLite, MySQL, SQL Server și o bază de date în memorie pentru testare.</value>
@@ -142,7 +142,7 @@
     <value>Funcționalități</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression and privacy protection." xml:space="preserve">
-    <value>Oferește un sistem integrat de gestionare a fișierelor cu comprimare automată a avatarurilor și protecție a confidențialității.</value>
+    <value>Oferă un sistem integrat de gestionare a fișierelor cu comprimare automată a avatarurilor și protecție a confidențialității.</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
     <value>Include un sistem integrat de gestionare a fișierelor cu compresie automată a avatarurilor.</value>
@@ -202,7 +202,7 @@
     <value>Modelele sunt validate pe ambele laturi, client și server, pe baza anotărilor de date.</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
-    <value>Suport pentru mai multe furnizori de baze de date</value>
+    <value>Suport pentru mai mulți furnizori de baze de date</value>
   </data>
   <data name="Multiple Database Support" xml:space="preserve">
     <value>Suport pentru Multiple Baze de Date</value>
@@ -265,7 +265,7 @@
     <value>Simulează mediuul examenului real cu teste simulare cu timp limitat și simte provocarea reală.</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
-    <value>Supraîncărcări de Configurații Inteligente</value>
+    <value>Suprascrieri inteligente de configurare</value>
   </data>
   <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Mod întunecat inteligent care se adaptează la setările sistemului utilizatorului.</value>

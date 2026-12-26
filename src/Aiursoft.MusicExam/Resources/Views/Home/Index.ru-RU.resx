@@ -121,7 +121,7 @@
     <value>Подготовлено для развертывания в Docker</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Dockerized for Easy Deployment</value>
+    <value>Готово к простому развёртыванию в Docker</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>Динамическая панель навигации</value>
@@ -208,7 +208,7 @@
     <value>Поддержка нескольких баз данных</value>
   </data>
   <data name="Music Tools" xml:space="preserve">
-    <value>Музыкальные инструменты</value>
+    <value>Инструменты для музыки</value>
   </data>
   <data name="Official Curriculum" xml:space="preserve">
     <value>Официальная программа</value>
@@ -256,10 +256,10 @@
     <value>Выберите вашу школу и уровень, чтобы начать практиковаться</value>
   </data>
   <data name="Sharpen your sight-singing skills with a vast library of melodies and interactive exercises." xml:space="preserve">
-    <value>Отточите навыки чтения нот с помощью обширной библиотеки мелодий и интерактивных упражнений.</value>
+    <value>Оттачивайте навыки пения с листа (сольфеджио) с помощью обширной библиотеки мелодий и интерактивных упражнений.</value>
   </data>
   <data name="Sight-Singing Practice" xml:space="preserve">
-    <value>Практика чтения нот</value>
+    <value>Практика сольфеджио</value>
   </data>
   <data name="Simulate the real exam environment with timed mock tests and get a feel for the actual challenge." xml:space="preserve">
     <value>Симулируйте реальную экзаменационную обстановку с тестами с отсчётом времени и почувствуйте настоящую сложность.</value>

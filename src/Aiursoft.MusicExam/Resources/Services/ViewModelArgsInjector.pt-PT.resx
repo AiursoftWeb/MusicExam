@@ -79,7 +79,7 @@
     <value>Criar Utilizador</value>
   </data>
   <data name="Delete Account" xml:space="preserve">
-    <value>Eliminar Conta</value>
+    <value>Eliminar conta</value>
   </data>
   <data name="Delete Role" xml:space="preserve">
     <value>Eliminar Função</value>
@@ -172,7 +172,7 @@
     <value>Não Encontrado</value>
   </data>
   <data name="Permission Details" xml:space="preserve">
-    <value>Detalhes de Permissões</value>
+    <value>Detalhes da Permissão</value>
   </data>
   <data name="Permissions" xml:space="preserve">
     <value>Permissões</value>

@@ -31,10 +31,10 @@
     <value>授權角色</value>
   </data>
   <data name="Global Management" xml:space="preserve">
-    <value>全球管理</value>
+    <value>全域管理</value>
   </data>
   <data name="Global Question Bank Management" xml:space="preserve">
-    <value>全球題庫管理</value>
+    <value>全域題庫管理</value>
   </data>
   <data name="Manage Roles" xml:space="preserve">
     <value>管理角色</value>
@@ -58,7 +58,7 @@
     <value>題庫名稱</value>
   </data>
   <data name="School / Level" xml:space="preserve">
-    <value>學校 / 年級</value>
+    <value>學校 / 級別</value>
   </data>
   <data name="paper(s)" xml:space="preserve">
     <value>卷</value>

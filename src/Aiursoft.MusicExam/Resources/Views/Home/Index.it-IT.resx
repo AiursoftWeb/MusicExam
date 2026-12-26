@@ -133,7 +133,7 @@
     <value>Passa facilmente tra provider come SQLite, MySQL, SQL Server e un database in memoria per i test.</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
-    <value>Scritta facilmente test di integrazione utilizzando database in memoria, sistemi di file temporanei, mock integrati e simulazione di richieste HTTP reali.</value>
+    <value>Scrivi facilmente test di integrazione utilizzando database in memoria, file system temporanei, mock integrati e simulazione di richieste HTTP reali.</value>
   </data>
   <data name="FAQ" xml:space="preserve">
     <value>FAQ</value>
@@ -202,7 +202,7 @@
     <value>I modelli vengono convalidati sia sul lato client che sul lato server in base alle annotazioni dei dati.</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
-    <value>Support per più provider di database</value>
+    <value>Supporto per più provider di database</value>
   </data>
   <data name="Multiple Database Support" xml:space="preserve">
     <value>Supporto per Database Multipli</value>
@@ -280,7 +280,7 @@
     <value>Avvia un nuovo progetto</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>Supporta sia le variabili di ambiente che le impostazioni basate sul database, con priorità automatica alle variabili di ambiente per sovrascritture seamless.</value>
+    <value>Supporta sia le variabili d'ambiente che le impostazioni basate sul database, con priorità automatica alle variabili d'ambiente per sovrascritture trasparenti.</value>
   </data>
   <data name="Technical Lead" xml:space="preserve">
     <value>Responsabile Tecnico</value>

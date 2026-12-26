@@ -79,13 +79,13 @@
     <value>Pemrosesan Tugas Latar Belakang</value>
   </data>
   <data name="Build your next big thing," xml:space="preserve">
-    <value>Bangun hal besar berikutnya Anda,</value>
+    <value>Bangun hal besar Anda berikutnya,</value>
   </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>Manajemen Pengguna Bawaan</value>
   </data>
   <data name="Comes with Docker support for simplified and consistent deployments." xml:space="preserve">
-    <value>Datang dengan dukungan Docker untuk penyebaran yang disederhanakan dan konsisten.</value>
+    <value>Dilengkapi dukungan Docker untuk deployment yang sederhana dan konsisten.</value>
   </data>
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
     <value>Dilengkapi dengan dukungan Docker penuh untuk penyebaran yang disederhanakan, konsisten, dan andal.</value>
@@ -121,7 +121,7 @@
     <value>Terdockerisasi untuk Deployment</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Dockerized untuk Deploi Mudah</value>
+    <value>Terkontainerisasi Docker untuk Deployment yang Mudah</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>Bilah Navigasi Dinamis</value>
@@ -265,7 +265,7 @@
     <value>Menciptakan suasana ujian yang sesungguhnya dengan ujian simulasi berwaktu dan rasakan tantangan sebenarnya.</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
-    <value>Opsi Pengaturan Cerdas</value>
+    <value>Penggantian Konfigurasi Cerdas</value>
   </data>
   <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Mode gelap cerdas yang menyesuaikan dengan pengaturan sistem pengguna.</value>
@@ -280,7 +280,7 @@
     <value>Mulai proyek baru</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>Mendukung kedua variabel lingkungan dan pengaturan berbasis database, dengan prioritas otomatis diberikan kepada variabel lingkungan untuk pembaruan yang mulus.</value>
+    <value>Mendukung baik variabel lingkungan maupun pengaturan berbasis basis data, dengan prioritas otomatis diberikan kepada variabel lingkungan untuk override yang mulus.</value>
   </data>
   <data name="Technical Lead" xml:space="preserve">
     <value>Pemimpin Teknis</value>

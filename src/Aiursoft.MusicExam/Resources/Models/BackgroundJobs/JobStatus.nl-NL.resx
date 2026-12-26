@@ -28,10 +28,10 @@
     <value>In afwachting</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>In behandeling</value>
+    <value>Verwerken</value>
   </data>
   <data name="Success" xml:space="preserve">
-    <value>Geslaagd</value>
+    <value>Succes</value>
   </data>
 
 </root>

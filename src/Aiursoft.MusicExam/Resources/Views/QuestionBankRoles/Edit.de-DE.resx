@@ -34,10 +34,10 @@
     <value>Wenn keine Rollen ausgewählt sind, ist diese Fragebank für alle Benutzer mit Prüfungsrechten öffentlich zugänglich.</value>
   </data>
   <data name="Manage Level Authorization" xml:space="preserve">
-    <value>Ebene-Berechtigungen verwalten</value>
+    <value>Stufenberechtigungen verwalten</value>
   </data>
   <data name="Manage Paper Roles" xml:space="preserve">
-    <value>Papierrollen verwalten</value>
+    <value>Prüfungsrollen verwalten</value>
   </data>
   <data name="Manage Question Bank Roles" xml:space="preserve">
     <value>Fragebank-Rollen verwalten</value>
@@ -46,7 +46,7 @@
     <value>Änderungen speichern</value>
   </data>
   <data name="Select Roles Authorized to Access" xml:space="preserve">
-    <value>Rollen auswählen, die Zugriff berechtigt sind</value>
+    <value>Rollen auswählen, die zum Zugriff berechtigt sind</value>
   </data>
 
 </root>

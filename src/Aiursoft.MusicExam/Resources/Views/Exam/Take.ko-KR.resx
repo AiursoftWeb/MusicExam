@@ -58,7 +58,7 @@
     <value>시험 제출</value>
   </data>
   <data name="This is a multiple choice question." xml:space="preserve">
-    <value>이것은 객관식 문제입니다.</value>
+    <value>이것은 복수 선택 문제입니다.</value>
   </data>
   <data name="This is a sight-singing question. Please review the sheet music and sing aloud." xml:space="preserve">
     <value>이것은 시창(sight-singing) 문제입니다. 악보를 확인하고 소리 내어 노래해 주세요.</value>

@@ -37,7 +37,7 @@
     <value>Global spørgsmålsbankstyring</value>
   </data>
   <data name="Manage Roles" xml:space="preserve">
-    <value>Administrer roller</value>
+    <value>Administrer Roller</value>
   </data>
   <data name="Manage which roles are authorized to access each paper." xml:space="preserve">
     <value>Styr hvilke roller der har tilladelse til at få adgang til hvert papir.</value>

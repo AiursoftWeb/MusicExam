@@ -31,7 +31,7 @@
     <value>Account verwijderen</value>
   </data>
   <data name="Delete Account Data" xml:space="preserve">
-    <value>Accountgegevens verwijderen</value>
+    <value>Gegevens account verwijderen</value>
   </data>
   <data name="This action will permanently erase your profile and all your exam records from our servers. This action cannot be undone." xml:space="preserve">
     <value>Deze actie verwijdert uw profiel en al uw examenresultaten permanent van onze servers. Deze actie kan niet ongedaan worden gemaakt.</value>

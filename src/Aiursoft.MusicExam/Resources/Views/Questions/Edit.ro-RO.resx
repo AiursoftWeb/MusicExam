@@ -22,7 +22,7 @@
     <value>Adaugă o altă opțiune</value>
   </data>
   <data name="Cancel" xml:space="preserve">
-    <value>Anulare</value>
+    <value>Anulează</value>
   </data>
   <data name="Explanation for the answer." xml:space="preserve">
     <value>Explicație pentru răspuns.</value>
@@ -43,7 +43,7 @@
     <value>Media întrebare (opțional)</value>
   </data>
   <data name="Save Changes" xml:space="preserve">
-    <value>Salvarea modificărilor</value>
+    <value>Salvează modificările</value>
   </data>
 
 </root>

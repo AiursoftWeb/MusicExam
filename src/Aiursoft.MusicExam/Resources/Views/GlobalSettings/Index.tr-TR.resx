@@ -73,7 +73,7 @@
     <value>Sistem Yapılandırması</value>
   </data>
   <data name="This setting is overridden by configuration." xml:space="preserve">
-    <value>Bu ayar yapılandırması tarafından geçersiz kılınmıştır.</value>
+    <value>Bu ayar yapılandırma tarafından geçersiz kılınmıştır.</value>
   </data>
   <data name="Upload" xml:space="preserve">
     <value>Yükle</value>

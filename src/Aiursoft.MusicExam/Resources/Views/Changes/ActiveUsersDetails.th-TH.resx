@@ -28,7 +28,7 @@
     <value>รายชื่อผู้ใช้งานที่ใช้งานอยู่</value>
   </data>
   <data name="Avatar" xml:space="preserve">
-    <value>รูปประจำตัว</value>
+    <value>รูปโปรไฟล์</value>
   </data>
   <data name="Back to Statistics" xml:space="preserve">
     <value>กลับไปยังสถิติ</value>

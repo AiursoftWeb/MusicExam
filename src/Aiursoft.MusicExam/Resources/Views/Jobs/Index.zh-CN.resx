@@ -49,10 +49,10 @@
     <value>监控和管理后台任务队列及其执行状态。</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
-    <value>监控和管理后台作业队列。您可以手动触发任何已注册的作业，或让调度程序自动运行它。</value>
+    <value>监控和管理后台作业队列。可手动触发任何已注册的作业，或让调度器自动运行。</value>
   </data>
   <data name="Never executed" xml:space="preserve">
-    <value>从未执行</value>
+    <value>未执行</value>
   </data>
   <data name="New Job A" xml:space="preserve">
     <value>新建任务 A</value>
@@ -88,7 +88,7 @@
     <value>最近执行历史</value>
   </data>
   <data name="Registered Jobs" xml:space="preserve">
-    <value>已注册作业</value>
+    <value>已注册任务</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>状态</value>

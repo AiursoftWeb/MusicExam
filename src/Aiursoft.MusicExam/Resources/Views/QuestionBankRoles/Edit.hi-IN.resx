@@ -25,7 +25,7 @@
     <value>सूची पर वापस जाएं</value>
   </data>
   <data name="If no roles are selected, all papers in this level will be public to all users with exam permissions. Note: This authorization applies to ALL papers under" xml:space="preserve">
-    <value>यदि कोई भी भूमिका चयनित नहीं की जाती है, तो इस स्तर के सभी पेपर सभी परीक्षा अनुमति वाले उपयोगकर्ताओं के लिए सार्वजनिक होंगे। नोट: यह अनुमति सभी पेपर्स के लिए लागू होती है जो नीचे दिए गए हैं @Model.SchoolName - @Model.Level.</value>
+    <value>यदि कोई भूमिका चयनित नहीं की जाती है, तो इस स्तर के सभी पेपर परीक्षा अनुमति वाले सभी उपयोगकर्ताओं के लिए सार्वजनिक होंगे। नोट: यह अनुमति निम्नलिखित के अंतर्गत सभी पेपर्स पर लागू होती है:</value>
   </data>
   <data name="If no roles are selected, this paper will be public to all users with exam permissions." xml:space="preserve">
     <value>यदि कोई भी भूमिका चुनी नहीं गई है, तो इस पेपर को परीक्षा की अनुमति वाले सभी उपयोगकर्ताओं के लिए सार्वजनिक कर दिया जाएगा।</value>
@@ -43,7 +43,7 @@
     <value>प्रश्न बैंक भूमिकाओं का प्रबंधन करें</value>
   </data>
   <data name="Save Changes" xml:space="preserve">
-    <value>बदलाव सहेजें</value>
+    <value>परिवर्तन सहेजें</value>
   </data>
   <data name="Select Roles Authorized to Access" xml:space="preserve">
     <value>प्रवेश के लिए अधिकृत भूमिकाएँ चुनें</value>

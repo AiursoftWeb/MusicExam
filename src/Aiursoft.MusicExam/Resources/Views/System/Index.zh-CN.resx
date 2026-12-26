@@ -43,7 +43,7 @@
     <value>确认应用重启</value>
   </data>
   <data name="Created" xml:space="preserve">
-    <value>创建时间</value>
+    <value>已创建</value>
   </data>
   <data name="Danger Zone" xml:space="preserve">
     <value>危险区域</value>
@@ -166,7 +166,7 @@
     <value>线程数</value>
   </data>
   <data name="Uptime" xml:space="preserve">
-    <value>正常运行时间</value>
+    <value>运行时间</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>用户名</value>

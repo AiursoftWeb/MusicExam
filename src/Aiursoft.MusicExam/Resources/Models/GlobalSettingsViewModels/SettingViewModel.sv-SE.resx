@@ -31,7 +31,7 @@
     <value>Beskrivning</value>
   </data>
   <data name="Is Configured" xml:space="preserve">
-    <value>Konfigurerad</value>
+    <value>Är konfigurerad</value>
   </data>
   <data name="Is Overridden By Config" xml:space="preserve">
     <value>Överskrivs av konfiguration</value>
@@ -40,16 +40,16 @@
     <value>Nyckel</value>
   </data>
   <data name="Max Size (MB)" xml:space="preserve">
-    <value>Max storlek (MB)</value>
+    <value>Maximal storlek (MB)</value>
   </data>
   <data name="Name" xml:space="preserve">
     <value>Namn</value>
   </data>
   <data name="Subfolder" xml:space="preserve">
-    <value>Underkatalog</value>
+    <value>Undermapp</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
-    <value>{0} krävs.</value>
+    <value>{0} är obligatoriskt.</value>
   </data>
   <data name="Type" xml:space="preserve">
     <value>Typ</value>

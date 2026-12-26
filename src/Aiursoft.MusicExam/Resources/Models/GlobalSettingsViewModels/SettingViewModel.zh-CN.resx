@@ -31,7 +31,7 @@
     <value>描述</value>
   </data>
   <data name="Is Configured" xml:space="preserve">
-    <value>已配置</value>
+    <value>是否已配置</value>
   </data>
   <data name="Is Overridden By Config" xml:space="preserve">
     <value>是否由配置覆盖</value>
@@ -49,7 +49,7 @@
     <value>子文件夹</value>
   </data>
   <data name="The {0} is required." xml:space="preserve">
-    <value>{0} 是必需的。</value>
+    <value>{0}是必填项。</value>
   </data>
   <data name="Type" xml:space="preserve">
     <value>类型</value>

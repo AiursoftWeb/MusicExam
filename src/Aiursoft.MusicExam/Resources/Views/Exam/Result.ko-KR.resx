@@ -43,7 +43,7 @@
     <value>이 문제 유형에 대한 상세 분석은 제공되지 않습니다.</value>
   </data>
   <data name="Question" xml:space="preserve">
-    <value>질문</value>
+    <value>문제</value>
   </data>
   <data name="Retake Exam" xml:space="preserve">
     <value>재시험</value>

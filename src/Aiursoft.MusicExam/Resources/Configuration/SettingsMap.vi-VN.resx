@@ -37,7 +37,7 @@
     <value>Tên thương hiệu</value>
   </data>
   <data name="ICP Number" xml:space="preserve">
-    <value>Số ICP</value>
+    <value>Số đăng ký ICP</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
     <value>Logo dự án</value>
@@ -46,13 +46,13 @@
     <value>Tên dự án</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
-    <value>Số giấy phép ICP cho người dùng Trung Quốc đại lục. Để trống để ẩn.</value>
+    <value>Số giấy phép ICP cho người dùng tại Trung Quốc đại lục. Để trống để ẩn.</value>
   </data>
   <data name="The brand logo displayed in the navbar and sidebar. Will fallback to default logo if not set." xml:space="preserve">
     <value>Logo thương hiệu được hiển thị trong thanh điều hướng và thanh bên. Sẽ dùng logo mặc định nếu không được thiết lập.</value>
   </data>
   <data name="The brand name displayed in the footer." xml:space="preserve">
-    <value>Tên thương hiệu được hiển thị ở chân trang.</value>
+    <value>Tên thương hiệu được hiển thị trong chân trang.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
     <value>Logo của dự án được hiển thị trong thanh điều hướng và chân trang. Hỗ trợ định dạng jpg, png, svg.</value>

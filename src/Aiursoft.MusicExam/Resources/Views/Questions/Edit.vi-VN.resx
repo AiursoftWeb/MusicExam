@@ -34,13 +34,13 @@
     <value>Nội dung phương án</value>
   </data>
   <data name="Option Media (Optional)" xml:space="preserve">
-    <value>Phương tiện lựa chọn (Tùy chọn)</value>
+    <value>Tệp phương tiện cho đáp án (Tùy chọn)</value>
   </data>
   <data name="Options" xml:space="preserve">
     <value>Các lựa chọn</value>
   </data>
   <data name="Question Media (Optional)" xml:space="preserve">
-    <value>Phương tiện câu hỏi (Tùy chọn)</value>
+    <value>Tệp phương tiện cho câu hỏi (Tùy chọn)</value>
   </data>
   <data name="Save Changes" xml:space="preserve">
     <value>Lưu Thay Đổi</value>

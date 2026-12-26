@@ -22,13 +22,13 @@
     <value>Ο σύνδεσμος προς την αρχική σελίδα της εταιρείας.</value>
   </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Επιτροπή Χρήστη Ρύθμιση Κουκλικού</value>
+    <value>Να Επιτρέπεται στον Χρήστη η Αλλαγή Ψευδωνύμου</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Επιτρέψτε στους χρήστες να τροποποιήσουν το ψευδώνυμό τους στη σελίδα διαχείρισης προφίλ.</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
-    <value>URL Αρχικής Σελίδας Μάρκας</value>
+    <value>URL αρχικής σελίδας εμπορικού σήματος</value>
   </data>
   <data name="Brand Logo" xml:space="preserve">
     <value>Λογότυπο Μάρκας</value>
@@ -37,7 +37,7 @@
     <value>Όνομα Εταιρείας</value>
   </data>
   <data name="ICP Number" xml:space="preserve">
-    <value>Αριθμός ΑΔΚ</value>
+    <value>Αριθμός ICP</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
     <value>Λογότυπο Έργου</value>
@@ -52,13 +52,13 @@
     <value>Το λογότυπο της εταιρείας που εμφανίζεται στην ναβιγατόρα και την πλευρική μπάρα. Θα επιστρέψει στο προεπιλεγμένο λογότυπο αν δεν έχει οριστεί.</value>
   </data>
   <data name="The brand name displayed in the footer." xml:space="preserve">
-    <value>Το όνομα της εταιρείας που εμφανίζεται στον ποδοσκαλισμό.</value>
+    <value>Το όνομα της εταιρείας που εμφανίζεται στο υποσέλιδο.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>Το λογότυπο του έργου που εμφανίζεται στην ναβιγατόρια και τον ποδόσκαλο. Υποστηρίζει jpg, png, svg.</value>
+    <value>Το λογότυπο του έργου που εμφανίζεται στη γραμμή πλοήγησης και στο υποσέλιδο. Υποστηρίζει jpg, png, svg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>Το όνομα του έργου που εμφανίζεται στην πρόσοψη.</value>
+    <value>Το όνομα του έργου που εμφανίζεται στο frontend.</value>
   </data>
   <data name="The name of the project displayed throughout the application." xml:space="preserve">
     <value>Το όνομα του έργου που εμφανίζεται σε όλη την εφαρμογή.</value>

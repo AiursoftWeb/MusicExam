@@ -22,7 +22,7 @@
     <value>Controlo de Acesso para</value>
   </data>
   <data name="Back to List" xml:space="preserve">
-    <value>Voltar à lista</value>
+    <value>Voltar à Lista</value>
   </data>
   <data name="If no roles are selected, all papers in this level will be public to all users with exam permissions. Note: This authorization applies to ALL papers under" xml:space="preserve">
     <value>Se não forem selecionadas funções, todos os documentos deste nível serão públicos para todos os utilizadores com permissões de exame. Nota: Esta autorização aplica-se a TODOS os documentos sob</value>

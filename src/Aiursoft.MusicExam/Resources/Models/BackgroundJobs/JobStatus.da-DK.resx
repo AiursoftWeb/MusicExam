@@ -22,16 +22,16 @@
     <value>Annulleret</value>
   </data>
   <data name="Failed" xml:space="preserve">
-    <value>Fejlet</value>
+    <value>Mislykket</value>
   </data>
   <data name="Pending" xml:space="preserve">
     <value>Afventer</value>
   </data>
   <data name="Processing" xml:space="preserve">
-    <value>I gang</value>
+    <value>Behandles</value>
   </data>
   <data name="Success" xml:space="preserve">
-    <value>Succes</value>
+    <value>Lykkedes</value>
   </data>
 
 </root>

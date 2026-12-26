@@ -64,7 +64,7 @@
     <value>角色</value>
   </data>
   <data name="Usage" xml:space="preserve">
-    <value>用量</value>
+    <value>使用次數</value>
   </data>
   <data name="User name" xml:space="preserve">
     <value>用戶名稱</value>

@@ -28,7 +28,7 @@
     <value>取消</value>
   </data>
   <data name="Configured" xml:space="preserve">
-    <value>已配置</value>
+    <value>已設定</value>
   </data>
   <data name="Configured - enter a new value to replace" xml:space="preserve">
     <value>已設定 - 輸入新值以取代</value>
@@ -82,7 +82,7 @@
     <value>值</value>
   </data>
   <data name="View Current File" xml:space="preserve">
-    <value>檢視現有檔案</value>
+    <value>查看現有檔案</value>
   </data>
 
 </root>

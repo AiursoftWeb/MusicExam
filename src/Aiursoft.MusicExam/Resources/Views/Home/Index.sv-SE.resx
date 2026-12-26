@@ -127,13 +127,13 @@
     <value>Dynamiskt navigeringsfält</value>
   </data>
   <data name="Easily switch between database providers, including SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
-    <value>Enkelt växla mellan databasleverantörer, inklusive SQLite, MySQL, SQL Server och en in-minnen-databas för testning.</value>
+    <value>Växla enkelt mellan databasleverantörer, inklusive SQLite, MySQL, SQL Server och en minnesdatabas för testning.</value>
   </data>
   <data name="Easily switch between providers like SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
     <value>Enkelt växla mellan leverantörer som SQLite, MySQL, SQL Server och ett minnesbaserat databassystem för testning.</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
-    <value>Skriv integrerationstester utan ansträngning med minnesdatabaser, temporära filsystem, inbyggd mockning och simulation av verkliga HTTP-begäranden.</value>
+    <value>Skriv integrationstester utan ansträngning med minnesdatabaser, temporära filsystem, inbyggd mockning och simulering av verkliga HTTP-begäranden.</value>
   </data>
   <data name="FAQ" xml:space="preserve">
     <value>Vanliga frågor</value>
@@ -244,7 +244,7 @@
     <value>Recensioner</value>
   </data>
   <data name="Robust Integration Testing" xml:space="preserve">
-    <value>Robust Integration Testing</value>
+    <value>Robust integrationstestning</value>
   </data>
   <data name="Scheduled Task Management" xml:space="preserve">
     <value>Planerad uppgiftshantering</value>
@@ -265,10 +265,10 @@
     <value>Simulera den verkliga provmiljön med tidsbegränsade övningsprov och få en känsla för den verkliga utmaningen.</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
-    <value>Smart Configuration Overrides</value>
+    <value>Smarta konfigurationsåsidosättningar</value>
   </data>
   <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
-    <value>Smart dark mode som anpassar sig efter användarens systeminställningar.</value>
+    <value>Smart mörkt läge som anpassar sig efter användarens systeminställningar.</value>
   </data>
   <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Smart mörkt läge som automatiskt anpassar sig efter användarens systeminställningar.</value>

@@ -25,10 +25,10 @@
     <value>キャンセル</value>
   </data>
   <data name="Danger Zone" xml:space="preserve">
-    <value>危険地帯</value>
+    <value>危険ゾーン</value>
   </data>
   <data name="Delete Account" xml:space="preserve">
-    <value>アカウント削除</value>
+    <value>アカウントを削除</value>
   </data>
   <data name="Delete Account Data" xml:space="preserve">
     <value>アカウントデータを削除する</value>
@@ -37,7 +37,7 @@
     <value>この操作により、プロフィールとすべての試験記録がサーバーから完全に削除されます。この操作は取り消すことができません。</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
-    <value>はい、アカウントを削除します</value>
+    <value>はい、アカウントを削除する</value>
   </data>
 
 </root>

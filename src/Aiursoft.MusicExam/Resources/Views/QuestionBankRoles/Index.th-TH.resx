@@ -22,7 +22,7 @@
     <value>การกระทำ</value>
   </data>
   <data name="All Question Banks" xml:space="preserve">
-    <value>ธนาคารคำถามทั้งหมด</value>
+    <value>คลังข้อสอบทั้งหมด</value>
   </data>
   <data name="All Question Papers" xml:space="preserve">
     <value>แบบทดสอบทั้งหมด</value>
@@ -43,7 +43,7 @@
     <value>จัดการบทบาทที่ได้รับอนุญาตให้เข้าถึงแต่ละแบบทดสอบ</value>
   </data>
   <data name="Manage which roles are authorized to access each question bank." xml:space="preserve">
-    <value>จัดการบทบาทที่ได้รับอนุญาตให้เข้าถึงแต่ละธนาคารคำถาม</value>
+    <value>จัดการบทบาทที่ได้รับอนุญาตให้เข้าถึงแต่ละคลังข้อสอบ</value>
   </data>
   <data name="No roles authorized (Public)" xml:space="preserve">
     <value>ไม่มีบทบาทที่ได้รับอนุญาต (สาธารณะ)</value>

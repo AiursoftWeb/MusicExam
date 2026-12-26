@@ -22,7 +22,7 @@
     <value>El enlace a la página principal de la marca.</value>
   </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Permitir que el usuario ajuste el apodo</value>
+    <value>Permitir al usuario modificar el apodo</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Permitir a los usuarios ajustar su apodo en la página de gestión de perfil.</value>
@@ -34,7 +34,7 @@
     <value>Logotipo de la marca</value>
   </data>
   <data name="Brand Name" xml:space="preserve">
-    <value>Nombre de la marca</value>
+    <value>Nombre de marca</value>
   </data>
   <data name="ICP Number" xml:space="preserve">
     <value>Número ICP</value>
@@ -46,7 +46,7 @@
     <value>Nombre del proyecto</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
-    <value>El número de licencia ICP para usuarios de la región principal de China. Deje en blanco para ocultarlo.</value>
+    <value>El número de licencia ICP para usuarios de China continental. Déjelo en blanco para ocultarlo.</value>
   </data>
   <data name="The brand logo displayed in the navbar and sidebar. Will fallback to default logo if not set." xml:space="preserve">
     <value>El logotipo de la marca mostrado en la barra de navegación y la barra lateral. Se utilizará el logotipo predeterminado como alternativa si no se establece.</value>
@@ -55,7 +55,7 @@
     <value>El nombre de la marca mostrado en el pie de página.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>El logotipo del proyecto se muestra en la barra de navegación y el pie de página. Se admiten formatos jpg, png y svg.</value>
+    <value>El logotipo del proyecto se muestra en la barra de navegación y el pie de página. Se admiten archivos jpg, png y svg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
     <value>El nombre del proyecto mostrado en la interfaz de usuario.</value>

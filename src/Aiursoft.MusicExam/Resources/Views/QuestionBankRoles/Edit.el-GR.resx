@@ -22,13 +22,13 @@
     <value>Έλεγχος πρόσβασης για</value>
   </data>
   <data name="Back to List" xml:space="preserve">
-    <value>Επιστροφή στη λίστα</value>
+    <value>Πίσω στη Λίστα</value>
   </data>
   <data name="If no roles are selected, all papers in this level will be public to all users with exam permissions. Note: This authorization applies to ALL papers under" xml:space="preserve">
     <value>Αν δεν επιλεγούν ρόλοι, όλα τα θέματα σε αυτό το επίπεδο θα είναι δημόσια για όλους τους χρήστες με δικαιώματα εξετάσεων. Σημείωση: Αυτή η άδεια εφαρμόζεται σε ΟΛΑ τα θέματα κάτω από</value>
   </data>
   <data name="If no roles are selected, this paper will be public to all users with exam permissions." xml:space="preserve">
-    <value>Αν δεν επιλεγούν ρόλοι, αυτό το εργαστήριο θα είναι δημόσιο για όλους τους χρήστες με άδεια πρόσβασης σε εξετάσεις.</value>
+    <value>Αν δεν επιλεγούν ρόλοι, αυτό το εξεταστικό δοκίμιο θα είναι δημόσιο για όλους τους χρήστες με δικαιώματα εξετάσεων.</value>
   </data>
   <data name="If no roles are selected, this question bank will be public to all users with exam permissions." xml:space="preserve">
     <value>Αν δεν επιλεγούν ρόλοι, αυτή η βάση ερωτήσεων θα είναι δημόσια για όλους τους χρήστες με δικαιώματα πρόσβασης σε εξετάσεις.</value>
@@ -46,7 +46,7 @@
     <value>Αποθήκευση Αλλαγών</value>
   </data>
   <data name="Select Roles Authorized to Access" xml:space="preserve">
-    <value>Επιλέξτε τις Ρόλους που έχουν άδεια πρόσβασης</value>
+    <value>Επιλέξτε τους Ρόλους που έχουν άδεια πρόσβασης</value>
   </data>
 
 </root>

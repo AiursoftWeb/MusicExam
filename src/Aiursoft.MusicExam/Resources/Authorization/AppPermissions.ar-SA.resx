@@ -103,10 +103,10 @@
     <value>يمنح الإذن بإعادة تشغيل نسخة التطبيق. قد يتسبب ذلك في انقطاعات في التوفر ولكن سيتم إعادة تحميل جميع الإعدادات والذاكرة المؤقتة.</value>
   </data>
   <data name="Manage Global Settings" xml:space="preserve">
-    <value>إدارة الإعدادات العالمية</value>
+    <value>إدارة الإعدادات العامة</value>
   </data>
   <data name="Manage Question Bank Roles" xml:space="preserve">
-    <value>إدارة أدوار مخزون الأسئلة</value>
+    <value>إدارة أدوار بنك الأسئلة</value>
   </data>
   <data name="Manage Questions" xml:space="preserve">
     <value>إدارة الأسئلة</value>
