@@ -22,7 +22,7 @@
     <value>Faites glisser et déposez les éléments pour les réorganiser. Cliquez sur Enregistrer lorsque vous avez terminé.</value>
   </data>
   <data name="Failed to save order. Please try again." xml:space="preserve">
-    <value>Échec de l'enregistrement de l'ordre. Veuillez réessayer.</value>
+    <value>Échec de l&apos;enregistrement de l&apos;ordre. Veuillez réessayer.</value>
   </data>
   <data name="Level" xml:space="preserve">
     <value>Niveau</value>
@@ -34,7 +34,7 @@
     <value>Ordre enregistré avec succès !</value>
   </data>
   <data name="Papers" xml:space="preserve">
-    <value>Sujets d'examen</value>
+    <value>Sujets d&apos;examen</value>
   </data>
   <data name="Save Order" xml:space="preserve">
     <value>Enregistrer l&apos;ordre</value>

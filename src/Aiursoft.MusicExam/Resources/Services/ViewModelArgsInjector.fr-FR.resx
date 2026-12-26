@@ -73,7 +73,7 @@
     <value>Cliquez pour vous connecter</value>
   </data>
   <data name="Create Exam Paper" xml:space="preserve">
-    <value>Créer un sujet d'examen</value>
+    <value>Créer un sujet d&apos;examen</value>
   </data>
   <data name="Create Role" xml:space="preserve">
     <value>Créer un rôle</value>
@@ -154,7 +154,7 @@
     <value>Gérer l&apos;autorisation de niveau</value>
   </data>
   <data name="Manage Paper Roles" xml:space="preserve">
-    <value>Gérer les rôles des sujets d'examen</value>
+    <value>Gérer les rôles des sujets d&apos;examen</value>
   </data>
   <data name="Manage Question Bank Roles" xml:space="preserve">
     <value>Gérer les rôles de la banque de questions</value>

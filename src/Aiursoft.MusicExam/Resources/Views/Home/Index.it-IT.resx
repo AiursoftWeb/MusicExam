@@ -280,7 +280,7 @@
     <value>Avvia un nuovo progetto</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>Supporta sia le variabili d'ambiente che le impostazioni basate sul database, con priorità automatica alle variabili d'ambiente per sovrascritture trasparenti.</value>
+    <value>Supporta sia le variabili d&apos;ambiente che le impostazioni basate sul database, con priorità automatica alle variabili d&apos;ambiente per sovrascritture trasparenti.</value>
   </data>
   <data name="Technical Lead" xml:space="preserve">
     <value>Responsabile Tecnico</value>
